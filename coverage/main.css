@@ -1,0 +1,1805 @@
+/* --- Karla --- */
+@font-face {
+  font-family: 'Karla';
+  src: url('../fonts/Karla/Karla-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'KarlaItalic';
+  src: url('../fonts/Karla/Karla-Italic.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'KarlaBold';
+  src: url('../fonts/Karla/Karla-Bold.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* --- Lora --- */
+@font-face {
+  font-family: 'Lora';
+  src: url('../fonts/Lora/Lora-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'LoraSemiBold';
+  src: url('../fonts/Lora/Lora-SemiBold.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'LoraItalic';
+  src: url('../fonts/Lora/Lora-Italic.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* --- Font Awesome --- */
+@font-face { 
+	font-family: 'Font Awesome 6 Free'; font-style: normal; 
+	font-weight: 900; 
+	src: url('../fonts/font-awesome-6.0.0-beta3/fa-solid-cleaned.woff2') format('woff2'); 
+	} 
+@font-face { 
+	font-family: 'Font Awesome 6 Free'; 
+	font-style: normal; 
+	font-weight: 900; 
+	src: url('../fonts/font-awesome-6.0.0-beta3/fa-brands-cleaned.woff2') format('woff2'); 
+	}
+
+
+/*[ RESTYLE TAG ]
+///////////////////////////////////////////////////////////
+*/
+* {
+	margin: 0px; 
+	padding: 0px; 
+	box-sizing: border-box;
+}
+
+body, html {
+	height: 100%;
+	font-family: Lora, sans-serif;
+  font-weight: 400;
+}
+
+/* ------------------------------------ */
+a {
+	font-family: Lora, 'Source Sans Pro';
+  font-weight: 400;
+	font-size: 15px;
+	line-height: 1.7;
+	color: #666666;
+	margin: 0px;
+	transition: all 0.4s;
+	-webkit-transition: all 0.4s;
+  -o-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+}
+
+a:focus {
+	outline: none !important;
+}
+
+a:hover {
+	text-decoration: none;
+	color: #5C1417 ;
+}
+
+/* ------------------------------------ */
+h1,h2,h3,h4,h5,h6 {
+	margin: 0px;
+}
+
+p {
+	font-family: Lora, 'Source Sans Pro';
+  font-weight: 400;
+	font-size: 15px;
+	line-height: 1.7;
+	color: #2A211E;
+	margin: 0px;
+}
+
+ul, li {
+	margin: 0px;
+	list-style-type: none;
+}
+
+/* ------------------------------------ */
+button {
+	outline: none !important;
+	border: none;
+	background: transparent;
+}
+
+button:hover {
+	cursor: pointer;
+}
+
+iframe {
+	border: none !important;
+}
+
+
+/* ------------------------------------ */
+.container {
+	max-width: 1200px;
+}
+
+.slick-slide {
+  outline: none !important;
+}
+
+.animated {
+  animation-duration: 0.3s;
+  animation-fill-mode: both;
+}
+
+/*[ BACK TO TOP ]
+///////////////////////////////////////////////////////////
+*/
+.btn-back-to-top {
+  display: none;
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  bottom: 40px;
+  right: 40px;
+  background-color: black;
+  opacity: 0.5;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  border-radius: 4px;
+  transition: all 0.4s;
+  -webkit-transition: all 0.4s;
+  -o-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+}
+
+.symbol-btn-back-to-top {
+  font-size: 22px;
+  color: white;
+  line-height: 1em;
+}
+
+.btn-back-to-top:hover {
+  opacity: 1;
+  cursor: pointer;
+}
+
+@media (max-width: 576px) {
+  .btn-back-to-top {
+    bottom: 15px;
+    right: 15px;
+  }
+}
+
+/* Gerer tailles background images */
+/* CSS */
+
+/* Section my-music */
+.section-video.parallax100.my-music {
+  background-image: url('../images/background/faridbenmiles-live-in-the-attic-dresden.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+@media (max-width: 1280px) {
+  .section-video.parallax100.my-music {
+    background-image: url('../images/background/faridbenmiles-live-in-the-attic-dresden-1280.webp');
+  }
+}
+
+@media (max-width: 768px) {
+  .section-video.parallax100.my-music {
+    background-image: url('../images/background/faridbenmiles-live-in-the-attic-dresden-768.webp');
+  }
+}
+
+@media (max-width: 480px) {
+  .section-video.parallax100.my-music {
+    background-image: url('../images/background/faridbenmiles-live-in-the-attic-dresden-480.webp');
+  }
+}
+
+/* Section palais-sommer */
+.header-intro.parallax100.palais-sommer {
+  background-image: url('../images/background/faridbenmiles-live-at-the-palais-sommer-dresden.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+@media (max-width: 1280px) {
+  .header-intro.parallax100.palais-sommer {
+    background-image: url('../images/background/faridbenmiles-live-at-the-palais-sommer-dresden-1280.webp');
+  }
+}
+
+@media (max-width: 768px) {
+  .header-intro.parallax100.palais-sommer {
+    background-image: url('../images/background/faridbenmiles-live-at-the-palais-sommer-dresden-768.webp');
+  }
+}
+
+@media (max-width: 480px) {
+  .header-intro.parallax100.palais-sommer {
+    background-image: url('../images/background/faridbenmiles-live-at-the-palais-sommer-dresden-480.webp');
+  }
+}
+
+/* Section fishing */
+.header-intro.parallax100.fishing {
+  background-image: url('../images/background/fishing-bw.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+@media (max-width: 1280px) {
+  .header-intro.parallax100.fishing {
+    background-image: url('../images/background/fishing-bw-1280.webp');
+  }
+}
+
+@media (max-width: 768px) {
+  .header-intro.parallax100.fishing {
+    background-image: url('../images/background/fishing-bw-768.webp');
+  }
+}
+
+@media (max-width: 480px) {
+  .header-intro.parallax100.fishing {
+    background-image: url('../images/background/fishing-bw-480.webp');
+  }
+}
+
+
+
+/*[ Menu dropdown ]
+===========================================================*/
+.submenu-icon {
+	font-size: 10px;
+}
+
+.main_menu > li:hover > .submenu-icon {
+	transform: rotate(180deg); 
+}
+
+
+
+/*[ Header ]
+///////////////////////////////////////////////////////////
+*/
+
+.wrap-menu-header {
+  position: absolute;
+  width: 100%;
+  height: 120px;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  border-top: 5px solid #5C1417;
+}
+
+.wrap_header {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-fixed .wrap-menu-header {
+  position: fixed;
+  height: 100px;
+  background-color: #5C1417;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/*[ Logo ]
+-----------------------------------------------------------
+*/
+.logo {
+  height: 60px;
+}
+
+.logo > a{
+  display: block;
+  height: 100%;
+}
+
+.logo > a > img {
+  height: 60px;
+  width: auto;
+  vertical-align: middle;
+}
+
+
+/*[ Menu ]
+-----------------------------------------------------------
+*/
+.wrap_menu {
+  height: 100%;
+}
+
+.menu {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.main_menu {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main_menu li {
+  display: block;
+  position: relative;
+}
+
+.main_menu > li {
+  padding-top: 10px;  
+  padding-bottom: 10px; 
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.main_menu > li > a {
+  font-family: Karla;
+  font-weight: 400;
+  font-size: 17px;
+  text-transform: uppercase;
+  color: white;
+  padding: 15px;
+}
+
+.header-fixed .main_menu > li > a {
+  color: white;
+}
+
+.main_menu > li:hover > a {
+  color: #CAC7C2 ;
+  text-decoration: none;
+}
+
+/* ------------------------------------ */
+.sub_menu {
+  position: absolute;
+  top:0;
+  left: 100%;
+  width: 225px;
+  background-color: #5C1417 ;
+
+  transform-origin: top left;
+  -webkit-transform: scale(0);
+  -ms-transform: scale(0);
+  -o-transform: scale(0);
+  transform: scale(0);
+
+  transition: all 0.4s;
+  -webkit-transition: all 0.4s;
+  -o-transition: all 0.4s;
+  -moz-transition: all 0.34; 
+}
+
+.main_menu > li > .sub_menu {
+  top:100%;
+  left: 0;
+  position: absolute;
+}
+
+.main_menu > li:hover .sub_menu {
+  -webkit-transform: scale(1);
+  -ms-transform: scale(1);
+  -o-transform: scale(1);
+  transform: scale(1);
+}
+
+.sub_menu li:hover > .sub_menu {
+  display: block;
+} 
+
+.sub_menu li {
+  background-color: #f2f2f2;
+  border-top: 1px solid #e0e0e0; 
+  transition: all 0.3s;
+  -webkit-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+}
+
+.sub_menu li:hover {
+  background-color: white;
+}
+
+.sub_menu li, .sub_menu a {
+  padding: 10px;
+  font-family: Lora, 'Source Sans Pro';
+  font-weight: 400;
+  font-size: 16px;
+  color: #212529 ;
+}
+
+/* Update by Claude (2026-12-04, Farid): block link, so that the second line of a long title starts under the first one (the side padding only applied to the first line). */
+.sub_menu a {
+  display: block;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.sub_menu > li:hover > a {
+  color: #5C1417  ;
+  text-decoration: none;
+}
+
+
+/*[ Social ]
+-----------------------------------------------------------
+*/
+.social a {
+  font-size: 15px;
+  color: white;
+}
+
+.header-fixed .social a {
+  color: white;
+}
+
+.social a:hover {
+  color: #CAC7C2 ;
+}
+
+.btn-show-sidebar {
+  width: 26px;
+  height: 15px;
+  border-top: 2px solid white;
+  border-bottom: 2px solid white;
+  display: none;
+}
+
+.header-fixed .btn-show-sidebar {
+  border-top: 2px solid white;
+  border-bottom: 2px solid white;
+}
+
+.btn-show-sidebar:hover {
+  border-top: 2px solid #CAC7C2 ;
+  border-bottom: 2px solid #CAC7C2 ;
+}
+
+@media (max-width: 1200px) {
+  .main_menu > li {
+    margin-left: 4px;
+    margin-right: 4px;
+  }
+
+  .social {padding-right: 0px;}
+
+  .logo {
+    height: 60px;
+  }
+  
+  
+}
+
+@media (max-width: 1041px) {
+  .wrap_menu {
+    display: none;
+  }
+
+  .wrap_header {
+    height: 100px;
+  }
+/*  .header-fixed {
+	height: 100px;
+	position:fixed;
+	background-color: #5C1417 ;
+	opacity: 0.95;
+	box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+  }*/
+}
+
+
+
+
+/*[ Sidebar ]
+///////////////////////////////////////////////////////////
+*/
+.sidebar {
+  position: fixed;
+  z-index: 1200;
+  width: 400px;
+  height: 100%;
+  overflow: auto;
+  background-color: white;
+  top: 0;
+  right: -400px;
+}
+
+@media (max-width: 576px) {
+  .sidebar {width: 340px;}
+}
+
+@media (max-width: 360px) {
+  .sidebar {width: 270px;}
+  .txt19 {font-size: 15px;}
+  .sidebar_sub_menu a {font-size: 13px;}
+	.sidebar_sub_menu  {padding-left: 5px !important;}
+}
+
+.show-sidebar {
+  right: 0px;
+}
+
+.btn-hide-sidebar {
+  position: absolute;
+  font-size: 24px;
+  color: #2A211E;
+  padding: 10px;
+  top: 20px;
+  right: 20px;
+}
+
+.overlay-sidebar {
+  position: fixed;
+  z-index: 1150;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+}
+
+.show-overlay-sidebar {
+  visibility: visible;
+  background-color: rgba(0,0,0,0.65);
+}
+
+/* ------------------------------------ */
+.item-gallery-sidebar {
+  display: block;
+  position: relative;
+  width: calc((100% - 30px) / 3 );
+  margin: 5px;
+}
+
+.item-gallery-sidebar::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  -webkit-transition: all 0.4s;
+  -o-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+  transition: all 0.4s;
+}
+
+.item-gallery-sidebar:hover:after {
+  background-color: rgba(236,29,37,0.7);
+}
+
+@media (max-width: 576px) {
+  .wrap_header {
+    height: 100px;
+  }
+
+  .gallery-sidebar {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+
+
+/*[ Slide1 ]
+///////////////////////////////////////////////////////////
+*/
+
+/*[ Slick1 ]
+-----------------------------------------------------------
+*/
+.wrap-slick1,
+.wrap-slick2,
+.wrap-slick3 {
+  position: relative;
+}
+
+.item-slick1,
+.item-slick2,
+.item-slick3 {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.item-slick1 {
+  height: 100vh;
+}
+
+.arrow-slick1, .arrow-slick2, .arrow-slick3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  font-size: 18px;
+  color: white;
+  position: absolute;
+  background-color: black;
+  opacity: 0;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -moz-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  -o-transform: translateY(-50%);
+  transform: translateY(-50%);
+  border-radius: 50%;
+  z-index: 200;
+  -webkit-transition: all 0.4s;
+  -o-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+  transition: all 0.4s;
+}
+
+.wrap-slick1:hover .arrow-slick1,
+.wrap-slick2:hover .arrow-slick2,
+.wrap-slick3:hover .arrow-slick3 {
+  opacity: 0.5;
+}
+
+.arrow-slick1:hover,
+.arrow-slick2:hover,
+.arrow-slick3:hover {
+  background-color: #5C1417 ;
+}
+
+.next-slick1,
+.next-slick2,
+.next-slick3 {
+  right: 50px;
+  left: auto;
+}
+
+.prev-slick1,
+.prev-slick2,
+.prev-slick3 {
+  left: 50px;
+  right: auto;
+}
+
+/* Banner Size vFarid */
+.home-banner {
+    position: relative;
+    width: 100%;
+    height: 820px; /* Adjust if necessary */
+    overflow: hidden;
+    display: flex;
+    align-items: center; /* Centers content vertically */
+    justify-content: center; /* Centers content horizontally */
+}
+
+.home-banner-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1; /* Ensures image stays behind */
+}
+
+/* Banner Size for pages other than Homepage */
+.page-banner {
+    position: relative;
+    width: 100%;
+    height: 545px; /* Adjust if necessary */
+    overflow: hidden;
+    display: flex;
+    align-items: center; /* Centers content vertically */
+    justify-content: center; /* Centers content horizontally */
+}
+
+.wrap-content-slide1 {
+    position: relative;
+    z-index: 2; /* Ensures content appears above image */
+    text-align: center;
+    color: white; /* Adjust text color if needed */
+    padding: 20px;
+    max-width: 100%;
+}
+
+.home-banner .flex-col-c-m {
+	width: 100%;
+	min-height: 90vh;
+}
+
+.header-text {margin-top: 440px; }
+
+/* Slick vFarid */
+
+.item1-slick1 {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  width: 100%;
+  /*min-height: 545px;*/
+}
+.item1-slick1 .flex-col-c-m {
+	width: 100%;
+	min-height: 545px;
+}
+
+
+.section-welcome .col-md-4 img {
+	width: 342px;
+	height: auto;
+}
+
+.row.key-points { margin-left:auto !important; margin-right: auto !important;}
+
+.row.key-points .col-md-4 { padding-left:auto !important; padding-right: auto !important;}
+
+#fbm-portrait { width: 500px; height: auto;}
+#fbm-tedx { width: 400px; height: auto;}
+
+.faq-item {margin-bottom: 10px; margin-top: 10px;}	
+
+
+#cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(219, 215, 210, 0.9);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 2px;
+  min-height: 120px;
+  height: 33vh;
+}
+
+#cookie-banner > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%; /* Ensure the child div takes up the full height */
+}
+
+#cookie-banner form {
+	display: flex;
+    gap: 20px; /* Space between checkboxes */
+	margin: 10px 0; /* Margin above and below the form */
+}
+
+#cookie-banner label {
+    font-family: Lora, 'Source Sans Pro';
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #2A211E;
+    margin: 2px;
+}
+
+.video-consent-banner {
+	background-color: rgba(219, 215, 210, 0.9);
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+	position: absolute; /* Position the item absolutely within the container */
+	top: 50%; /* Move the item down by 50% of the container's height */
+	left: 50%; /* Move the item right by 50% of the container's width */
+	transform: translate(-50%, -50%); /* Adjust the item's position to truly center it */
+	z-index: 10;
+}
+
+
+.video-consent-banner button, #accept-calendar-consent {
+	display: flex;
+    background-color: #5C1417;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+	margin: 5px;
+}
+
+#cookie-banner button{
+	display: flex;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+	margin-left: 5px;
+	margin-right: 5px;
+}
+
+#accept-cookies {
+  background-color: #5C1417; 
+  color: #ffffff;
+}
+#accept-cookies:hover, #reject-cookies:hover, #prefer-cookies:hover {
+  transform: scale(1.1);
+}
+
+#prefer-cookies {
+  background-color: #EFEFED; /* Gray */
+  color: #2A211E;
+}
+
+#reject-cookies {
+  background-color: #837874 ; /* Muted brown */
+  color: #ffffff;
+}
+
+.video-consent-banner button:hover, #accept-calendar-consent:hover {
+  background-color: #4a1013;
+  color: white ;
+  transform: scale(1.1);
+}
+
+.modal-cal {
+    padding: 0px !important;
+    z-index: 9999;
+    overflow-x: hidden;
+    overflow-y: auto !important;
+	position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    outline: 0;
+}
+
+
+@media (max-width: 576px) {
+  .next-slick1 {
+    right: 15px;
+  }
+
+  .prev-slick1 {
+    left: 15px;
+  }
+}
+
+/* ------------------------------------ */
+.wrap-slick1-dots {
+  position: absolute;
+  width: 100%;
+  height: 65px;
+  left: 0;
+  bottom: 0;
+}
+
+.slick1-dots {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.slick1-dots li {
+  padding-left: 3px;
+  padding-right: 3px;
+}
+
+.slick1-dots li button {
+  display: block;
+  color: transparent;
+  background-color: #958e88;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+
+  -webkit-transition: all 0.4s;
+  -o-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+  transition: all 0.4s;
+}
+
+
+.slick1-dots li button:hover {
+    border: 3px solid white;
+    background-color: #d41b22;
+}
+
+.slick1-dots li.slick-active button {
+    border: 3px solid white;
+    background-color: #d41b22;
+} 
+
+/*[ Caption ]
+-----------------------------------------------------------
+*/
+@media (max-width: 768px) {
+  .wrap-content-slide1 .tit1 {
+    font-size: 40px;
+  }
+
+  .wrap-content-slide1 .txt1 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 576px) {
+  .wrap-content-slide1 .tit1 {
+    font-size: 26px;
+  }
+
+  .wrap-content-slide1 .txt1 {
+    font-size: 18px;
+  }
+}
+
+
+/*[ Button1 ]
+///////////////////////////////////////////////////////////
+*/
+.btn1 {
+  background: #5C1417 ;
+  border-radius: 5px;
+  transition: transform 0.4s ease-in-out;
+}
+
+.btn1:hover {
+  background-color: #4a1013;
+  color: white ;
+  transform: scale(1.1);
+}
+
+/*[ Button3 ]
+///////////////////////////////////////////////////////////
+*/
+.btn3 {
+  background: #5C1417;
+  border-radius: 5px;
+}
+
+.btn3:hover {
+  background-color: #4a1013;
+  color: #ececec ;
+  transform: scale(1.1);
+
+}
+
+/*[ Button4 ]
+///////////////////////////////////////////////////////////
+*/
+.btn4 {
+  background: #5C1417 ;
+  border-radius: 5px;
+  width: auto;
+  height: auto;
+  padding: 10px;
+}
+
+.btn4:hover {
+  background-color: #4a1013;
+  color: white ;
+  transform: scale(1.1);
+}
+
+/*[ Play Button over Cover ]
+///////////////////////////////////////////////////////////
+*/
+.blo1.position-relative {
+    position: relative;
+}
+
+.album-btn-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/*[ Signup Input ]*/
+
+input {
+	outline: none;
+	border: none !important;
+}
+
+
+/*[ Intro ]
+///////////////////////////////////////////////////////////
+*/
+.header-intro {
+  background-attachment: fixed;
+  background-position: center 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+/*[ Slick2 ]
+-----------------------------------------------------------
+*/
+
+.arrow-slick2 {
+  top: 53%;
+}
+
+
+@media (max-width: 576px) {
+  .next-slick2 {
+    right: 15px;
+  }
+
+  .prev-slick2 {
+    left: 15px;
+  }
+}
+
+/* ------------------------------------ */
+.wrap-slick2-dots {
+  position: absolute;
+  width: 100%;
+  height: 128px;
+  left: 0;
+  bottom: 0;
+}
+
+.slick2-dots {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.slick2-dots li {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.slick2-dots li button {
+  display: block;
+  color: transparent;
+  background-color: #cccccc;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  -webkit-transition: all 0.4s;
+  -o-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+  transition: all 0.4s;
+}
+
+
+.slick2-dots li button:hover {
+  border: 1px solid #d41b22;
+  background-color: #d41b22;
+}
+
+.slick2-dots li.slick-active button {
+  border: 1px solid #d41b22;
+  background-color: #d41b22;
+} 
+
+
+/*[ Slide3 ]
+///////////////////////////////////////////////////////////
+*/
+
+/*[ Slick3 ]
+-----------------------------------------------------------
+*/
+
+
+.arrow-slick3 {
+  top: 40%;
+}
+
+
+@media (max-width: 576px) {
+  .next-slick3 {
+    right: 15px;
+  }
+
+  .prev-slick3 {
+    left: 15px;
+  }
+}
+
+/* ------------------------------------ */
+.wrap-slick3-dots {
+  width: 100%;
+  height: 28px;
+}
+
+.slick3-dots {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.slick3-dots li {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.slick3-dots li button {
+	display: block;
+	color: rgba(0, 0, 0, 0.6); /* Slightly visible text */
+	background-color: rgba(204, 204, 204, 0.8); /* Less transparent */
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	border: 1px solid #888888; /* Light gray border */
+	background-clip: padding-box;
+	font-size: 0;
+
+	-webkit-transition: all 0.4s;
+	o-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+
+.slick3-dots li button:hover {
+  border: 1px solid #5C1417;
+  background-color: #5C1417;
+}
+
+.slick3-dots li.slick-active button {
+  border: 1px solid #5C1417;
+  background-color: #5C1417;
+} 
+
+
+/*[ Block1  ]
+///////////////////////////////////////////////////////////
+*/
+
+.wrap-welcome-blo2{max-width: 60%; margin:auto;}
+#teaching-approach .wrap-welcome-blo2 {
+  max-width: 90%;
+}
+
+.awards img {max-width: 100%; height: auto; }
+
+.awards {
+	width: 100%; 
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: auto;
+}
+
+.footer-flex {
+	display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.footer-content a {
+    margin-left: 15px;
+}
+
+/*[ Language Icons -vFarid  ]
+///////////////////////////////////////////////////////////
+*/
+.flag-icon {
+  width: 20px; 
+  height: auto;
+  margin-right: 5px;
+}
+
+.language-switcher {
+  position: relative;
+  display: inline-block;
+  z-index: 1000;
+}
+
+.language-dropdown {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.language-dropdown .arrow-down {
+  margin-left: 4px;
+}
+
+.language-options {
+  display: none;
+  position: absolute;
+  top: calc(100% + 5px); /* Juste 5px en dessous */
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  list-style: none;
+  padding: 5px 0;
+  margin: 0;
+  min-width: 120px;
+  white-space: nowrap;
+  z-index: 1000;
+}
+
+/* Ajouter un padding invisible pour créer un pont */
+.language-switcher::after {
+  content: '';
+  position: absolute;
+  bottom: -10px; /* Étendre la zone hover vers le bas */
+  left: 0;
+  width: 100%;
+  height: 20px; /* Zone tampon entre le bouton et le dropdown */
+  background: transparent;
+}
+
+.language-options li {
+  padding: 8px 10px;
+}
+
+.language-options li:hover {
+  background-color: #f8f8f8 !important; /* Changé pour voir l'effet hover */
+}
+
+.language-options li a {
+  text-decoration: none;
+  color: #2A211E !important;
+  display: flex;
+  align-items: center;
+}
+
+.language-options li a:hover {
+  color: #5C1417 !important;
+  text-decoration: none;
+}
+
+.language-switcher:hover .language-options {
+  display: block;
+}
+
+
+
+/*[ Block5 -vFarid  ]
+///////////////////////////////////////////////////////////
+*/
+.blo5 {
+position: relative;
+  padding: 10px;
+  border-radius: 10px;
+}
+/*[ Block6 -vFarid  ]
+///////////////////////////////////////////////////////////
+*/
+.blo6 {
+position: relative;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+
+/*[ Block2 ]
+///////////////////////////////////////////////////////////
+*/
+.blo2 {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.wrap-pic-blo2 {
+  display: block;
+  width: 50%;  
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.wrap-text-blo2 {
+  background-color: white;
+  width: 50%;
+  min-height: 390px;
+}
+
+
+.menu-sidebar {
+    text-align: left; /* Aligns text to the left */
+    padding-left: 20px; /* Add some space from the left */
+}
+
+.menu-sidebar li {
+    display: block; /* Ensure full width */
+
+}
+
+.menu-sidebar a {
+    display: block; /* Makes the links take full width */
+    text-align: left; /* Ensures text inside is left-aligned */
+}
+
+
+/* Sub Menu Properties for Sidebar */
+.sidebar_sub_menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-in-out; /* Smooth dropdown effect */
+	padding-left: 20px;
+}
+
+.sidebar_sub_menu li {
+	padding-bottom: 2px;
+	padding-top: 2px;
+}
+
+.sidebar_sub_menu.open {
+    max-height: 500px; /* Adjust this value as needed */
+}
+
+.rotate {
+    transform: rotate(180deg);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+/* ------------------------------------ */
+.effect1 {
+  background-color: #cf2227;
+  opacity: 0.9;
+  position: relative;
+}
+.effect1 .txt-effect1 {
+  width: 390px;
+  height: 50px;
+  transform-origin: center center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%) rotateZ(90deg);
+  -moz-transform: translate(-50%, -50%) rotateZ(90deg);
+  -ms-transform: translate(-50%, -50%) rotateZ(90deg);
+  -o-transform: translate(-50%, -50%) rotateZ(90deg);
+  transform: translate(-50%, -50%) rotateZ(90deg);
+}
+
+/* Price Table */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* General table styling */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ececec;
+    text-align: center;
+}
+
+/* Borders for table and cells */
+.table-bordered th, 
+.table-bordered td {
+    border: 1px solid #ececec;
+    padding: 5px;
+}
+
+/* Header Styling */
+.table thead {
+    background-color: #823131; /* Your terracotta color */
+    color: white;
+}
+
+/* Add alternating row colors */
+.table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+	color: #212529;
+}
+
+/* Button inside the table */
+.table a.btn-primary {
+    background-color: #823131; /* Terracotta */
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: #ececec;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.table a.btn-primary:hover {
+    background-color: #6b2727; /* Darker terracotta */
+}
+
+/* Responsive Table - Small Screens */
+@media screen and (max-width: 768px) {
+    .table {
+        font-size: 14px;
+    }
+    .table a.btn-primary {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 1041px) {
+  .blo2 {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .wrap-pic-blo2 {
+    width: 100%;
+    height: 390px;
+  }
+
+  .wrap-text-blo2 {
+    width: 100%;
+    min-height: 390px;
+  }
+  .subtit1 {
+	  font-size: 18px;
+  }
+  .size2 {
+  max-width: 280px;
+	}
+}
+
+.rounded-circle{border-radius:50%}
+
+/*[ Video ]
+///////////////////////////////////////////////////////////
+*/
+.section-video {
+  background-attachment: fixed;
+  background-position: center 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.content-video {
+  background-color: rgba(0,0,0,0.5);
+}
+
+/*[ Modal video 01 ]
+-----------------------------------------------------------
+*/
+body {padding-right: 0px !important;}
+.modal {
+  padding: 0px !important;
+  z-index: 9999;
+  overflow-x: hidden;
+  overflow-y: auto !important;
+}
+.modal-open {overflow-y: scroll;}
+
+/* ------------------------------------ */
+.modal-backdrop {
+  background-color: transparent;
+}
+
+#modal-video-01 {
+  background-color: rgba(0,0,0,0.8);
+  z-index: 1250;
+  
+}
+
+#modal-video-01 .modal-dialog {
+  max-width: 100% !important;
+  height: 100% !important;
+  padding: 0;
+  margin: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.wrap-video-mo-01 {
+  width: 854px;
+  height: auto;
+  position: relative;
+  margin: 15px;
+}
+
+.video-mo-01 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  -webkit-transition: all 2s;
+  -o-transition: all 2s;
+  -moz-transition: all 2s;
+  transition: all 2s;
+}
+
+.video-mo-01 iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.close-mo-video-01 {
+  font-size: 50px;
+  color: white;
+  opacity: 0.6;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  z-index: 1250;
+  width: 60px;
+  height: 60px;
+  top: 0;
+  right: 0;
+}
+
+.close-mo-video-01:hover {
+  cursor: pointer;
+  opacity: 1;
+}
+
+
+
+/*[ Blog ]
+///////////////////////////////////////////////////////////
+*/
+.time-blog {
+  position: absolute;
+  left: 14px;
+  bottom: 11px;
+  background-color: rgba(0,0,0,0.5);
+  padding: 3px 15px;
+
+  font-family: Lora, 'Source Sans Pro';
+  font-weight: 400;
+  font-size: 12px;
+  color: white;
+  border-radius: 4px;
+
+}
+
+
+/*[ Gallery footer ]
+///////////////////////////////////////////////////////////
+*/
+
+.end-footer > a:hover {
+	color: #5C1417;
+}
+footer > a:hover {
+	color: #5C1417;
+}
+
+.item-gallery-footer {
+  display: block;
+  position: relative;
+  width: calc((100% - 50px) / 4 );
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.item-gallery-footer::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  -webkit-transition: all 0.4s;
+  -o-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+  transition: all 0.4s;
+}
+
+.item-gallery-footer:hover:after {
+  background-color: rgba(236,29,37,0.7);
+}
+
+
+/* 📌 TOC container - Hidden by default */
+#toc-container {
+    position: fixed;
+    top: 110px;
+    right: 20px;
+    width: 135px;
+    z-index: 50; /* Update by Claude (2026-12-04): was 1; the banner text (z-index 2) covered the box when the menu "Contact" link opens it at the top of the page */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+/* 📌 Show TOC after scrolling past banner */
+#toc-container.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 📌 TOC box */
+#floating-toc {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+	margin-top: 48px;
+}
+
+/* 📌 Title */
+#floating-toc h4 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+/* 📌 TOC Links */
+#floating-toc ul {
+    list-style: none;
+    padding: 0;
+}
+
+#floating-toc ul li {
+    margin-bottom: 8px;
+}
+
+#floating-toc a {
+    text-decoration: none;
+    color: #2A211E;
+    transition: color 0.2s;
+}
+
+#floating-toc a:hover {
+    color: #823131;
+}
+
+/* 📌 Highlight active section */
+#floating-toc a.active {
+    font-weight: bold;
+    color: #823131;
+}
+
+
+  
+/* 📌 TOC Toggle Button */
+#toc-toggle {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: black;
+	opacity: 0.5;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#toc-toggle:focus {
+    background: black;
+    opacity: 0.5;
+    outline: none; /* Removes the default focus outline */
+}
+
+#toc-toggle:hover, #toc-toggle.active  {
+    background: #5C1417;
+    opacity: 1;
+}
+
+/* 📌 Hide TOC when collapsed */
+#floating-toc.hidden {
+    display: none;
+}
+
+.toc-icon {
+	color: #5C1417;
+	visibility: hidden;
+}
+
+#floating-toc a.active .toc-icon {
+	visibility: visible;
+}
+
+
+/* Update by Claude (2026-12-04): uniform spacing scale for the whole site (Farid OK, 2026-12-04).
+   Before: spacing classes like m-b-30, p-b-40, m-t-10 or p-b-100 were used in the pages but do not exist in util.css, so sections had 15 to 104px of space.
+   .sec       = content section: 60px above and below (40px on phones)
+   .sec-head  = section title block (small italic title + h2): 30px below (20px on phones)
+   .sec-cta   = link or button after a text: 20px above
+   Cards and columns: 30px apart. */
+.sec { padding-top: 60px; padding-bottom: 60px; }
+.sec-head { margin-bottom: 30px; }
+.sec-cta { margin-top: 20px; }
+/* sign-up band: its fields have 10px margins (5px on phones and tablets), taken off so the band follows the scale too */
+.sec .signup-form { margin-top: -10px; margin-bottom: -10px; }
+/* row of buttons (each button has a 10px margin, class m-10): text -> button = 20px, nothing extra at the end of the section */
+.sec-btns { margin-top: -10px; margin-bottom: -10px; }
+/* FAQ: each question has 10px above and below (.faq-item), taken off at the edges of the list */
+.section-faq.sec .row { margin-top: -10px; margin-bottom: -10px; }
+/* row of columns that each have 30px below them (p-b-30): no extra 30px at the end of the row */
+.sec .sec-cols { margin-bottom: -30px; }
+/* .sec-cta on a link (inline element): needs inline-block for the 20px to apply */
+a.sec-cta { display: inline-block; }
+/* column cards (p-around8, transparent): no extra 14px above and below, so the section keeps its 60px */
+.sec .p-around8 { padding-top: 0; padding-bottom: 0; }
+@media (max-width: 768px) {
+	.sec { padding-top: 40px; padding-bottom: 40px; }
+	.sec-head { margin-bottom: 20px; }
+	.sec .signup-form { margin-top: -5px; margin-bottom: -5px; }
+	/* stacked column cards: 30px apart (util.css gives 20px), none after the last one */
+	.section-welcome.sec .col-md-4 { margin-bottom: 30px; }
+	.section-welcome.sec .col-md-4:last-child { margin-bottom: 0; }
+}
+
+/* Update by Claude (2026-12-04): stacked columns (index, lessons, private lessons) never wider than the screen.
+   util.css gives their photos a fixed width (320px), which made the columns 3px wider than a 375px phone. */
+@media (max-width: 767px) {
+	.section-welcome .row > .col-md-4 { max-width: 100%; }
+	.section-welcome .col-md-4 img { max-width: 100%; }
+}
+
+/* Update by Claude (2026-12-04): cookie banner on phones: one choice per line (the 4 labels were squeezed into narrow columns). */
+@media (max-width: 767px) {
+	#cookie-banner form { flex-direction: column; align-items: flex-start; gap: 0; text-align: left; }
+}
+
+/* Update by Claude (2026-12-04): small line under the newsletter field */
+.signup-note { margin: 20px 15px 0; text-align: center; font-size: 13px; line-height: 1.5; }
+.signup-note .inline-link { display: inline; font-size: inherit; }
+
+/* Update by Claude (2026-12-04): at exactly 768px (tablet upright) both the phone rules of util.css and the 3-column rules of Bootstrap applied,
+   which made index, lessons and private lessons 278px too wide. The columns are stacked there, as on phones. */
+@media (min-width: 768px) and (max-width: 768px) {
+	.section-welcome .row:not(.key-points) > .col-md-4 { flex: 0 0 100%; max-width: 600px; }
+}
