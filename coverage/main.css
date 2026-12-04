@@ -766,6 +766,9 @@ iframe {
 .faq-item {margin-bottom: 10px; margin-top: 10px;}	
 
 
+/* Update by Claude (2026-12-04): the <main> element has no box of its own, so the layout stays the same */
+main { display: contents; }
+
 #cookie-banner {
   position: fixed;
   bottom: 0;
@@ -862,7 +865,7 @@ iframe {
 }
 
 #reject-cookies {
-  background-color: #837874 ; /* Muted brown */
+  background-color: #6B615D; /* Update by Claude (2026-12-04), PageSpeed: darker brown, better contrast with the white text (before: #837874) */
   color: #ffffff;
 }
 
@@ -1824,3 +1827,17 @@ a.sec-cta { display: inline-block; }
 /* 4) same for the banners of index and about: their button almost touched the next section on phones and small tablets */
 @media (min-width: 361px) and (max-width: 576px) { .home-banner .header-text { padding-bottom: 50px; } }
 @media (min-width: 769px) and (max-width: 1041px) { .home-banner .header-text { padding-bottom: 40px; } }
+
+/* Update by Claude (2026-12-04), Farid: cookie banner on phones (also turned sideways): the height follows the content (before: fixed, 1/3 of the screen,
+   the first line was outside the background and the buttons below the screen). If the screen is very low, only the choices scroll: the text and the 3 buttons stay visible.
+   dvh = height really visible, without the bars of the browser (vh = for older browsers). */
+@media (max-width: 767px), (max-height: 600px) {
+	#cookie-banner { height: auto; min-height: 0; margin: 0; padding: 12px 10px; background-color: rgba(219, 215, 210, 0.97); z-index: 1000; }
+	#cookie-banner > div { height: auto; max-height: calc(90vh - 24px); max-height: calc(90dvh - 24px); }
+	#cookie-banner p, #cookie-banner .cookie-buttons { flex: 0 0 auto; margin-bottom: 0; }
+	#cookie-banner p { line-height: 1.4; }
+	#cookie-banner form { flex: 0 1 auto; min-height: 0; overflow-y: auto; margin: 8px 0; }
+	#cookie-banner label { line-height: 1.5; }
+}
+/* link of the cookie banner: dark red and underlined, easier to read (before: grey) */
+#cookie-banner p a { color: #5C1417; text-decoration: underline; }

@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
         let videoUrl = modal.getAttribute("data-video-url");
 
         if (!videoUrl) {
-            console.error(`Missing video URL for ${modalId}`);
+            // Update by Claude (2026-12-04), PageSpeed: no error message anymore, the calendar window has no video and that is normal
             return;
         }
 
