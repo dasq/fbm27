@@ -213,7 +213,8 @@
 
 	<!-- Title Page -->
 	<section class="section-slide">
-		<div class="page-banner">
+		<!-- Update by Claude (2026-12-04), Farid: banner-btn = room below the button on phones (coverage/main.css). -->
+		<div class="page-banner banner-btn">
 			<img
 			  class="home-banner-img"
 			  src="images/background/faridbenmiles-live-in-the-attic-dresden-3-1280.jpg"
@@ -481,7 +482,14 @@
 	<!-- Update by Claude (2026-12-04): spacing scale (class sec): 60px above/below, 40px on phones, title 30px (20px on phones). -->
 	<section class="section-welcome bg1 sec" id="concerts">
 		<div class="container t-center">
-			<!-- Update by Claude (2026-12-04): concert dates hidden (no dates for now). To restore: remove the comment marks around this block AND around the script after the quote band, then replace the 2 example dates.
+			<!-- Update by Claude (2026-12-04), Farid: concert list shown again, empty for now: the "New dates are coming soon" text appears by itself.
+			     To add a concert, copy this model between <ul> and </ul> (data-date = YYYY-MM-DD):
+				<li data-date="2027-01-23">
+					<span class="concert-date">23 Jan 2027</span>
+					<span class="concert-place"><strong>Venue name</strong>, Dresden</span>
+					<a href="https://..." target="_blank" rel="noopener" class="txtlink">Info &amp; tickets</a>
+				</li>
+			-->
 			<span class="tit2 t-center">
 				Come and listen
 			</span>
@@ -489,19 +497,8 @@
 				Upcoming Concerts
 			</h2>
 			<ul class="concert-list" id="concert-list">
-				[ PLACEHOLDER concerts: replace or delete these 2 examples. ]
-				<li data-date="2027-01-23">
-					<span class="concert-date">23 Jan 2027</span>
-					<span class="concert-place"><strong>Venue name (PLACEHOLDER)</strong>, Dresden</span>
-					<a href="#" target="_blank" rel="noopener" class="txtlink">Info &amp; tickets</a>
-				</li>
-				<li data-date="2027-03-12">
-					<span class="concert-date">12 Mar 2027</span>
-					<span class="concert-place"><strong>Venue name (PLACEHOLDER)</strong>, Leipzig</span>
-					<a href="#" target="_blank" rel="noopener" class="txtlink">Info &amp; tickets</a>
-				</li>
 			</ul>
-			[ Shown automatically when there is no upcoming concert ]
+			<!-- Shown automatically when there is no upcoming concert -->
 			<div id="no-concerts" style="display: none;">
 				<p class="m-b-20">
 					New dates are coming soon. Be the first to know: join my <a href="#mc-embedded-subscribe-form" class="inline-link">newsletter <i class="fas fa-caret-down submenu-icon"></i></a>
@@ -511,8 +508,7 @@
 			<p class="m-t-15">
 				Would you like a concert in your town, venue or living room? <a href="#booking" class="inline-link">Book me <i class="fas fa-caret-down submenu-icon"></i></a>
 			</p>
-			-->
-			<h3 class="txt5 m-b-15">Some of the stages I have had the joy to play on</h3>
+			<h3 class="txt5 m-t-33 m-b-15">Some of the stages I have had the joy to play on</h3>
 			<!-- To check: logos taken from images/logos (all already in the folder). Remove any that should not be shown. -->
 			<div class="stage-logos d-flex justify-content-center align-items-center flex-w m-b-0">
 				<img src="images/logos/palaissommer.png" width="180" height="80" loading="lazy" alt="Palais Sommer Dresden">
@@ -573,8 +569,7 @@
 		</div>
 	</section>
 
-	<!-- Update by Claude (2026-12-04): script of the concert dates, hidden with them (see the section "concerts" above).
-	[ Upcoming concerts: hides past dates and shows "New dates coming soon" when the list is empty ]
+	<!-- Upcoming concerts: hides past dates and shows "New dates coming soon" when the list is empty -->
 	<script>
 		document.addEventListener("DOMContentLoaded", function () {
 			var today = new Date().toISOString().slice(0, 10);
@@ -589,7 +584,6 @@
 			}
 		});
 	</script>
-	-->
 
 
 	<!-- Sign up -->
@@ -610,7 +604,8 @@
 			</form>
 			<!-- Update by Claude (2026-12-04), Farid: link to the privacy policy under the newsletter field (and typo "Email Adrress" corrected). -->
 			<p class="signup-note">
-				You finish signing up on Mailchimp. How your data is used: <a href="privacy-policy.html" class="inline-link">privacy policy (Datenschutz)</a>
+				<!-- Update by Claude (2026-12-04), Farid: shorter (before: You finish signing up on Mailchimp. How your data is used: ...). -->
+				Newsletter sent with Mailchimp · <a href="privacy-policy.html" class="inline-link">Privacy policy (Datenschutz)</a>
 			</p>
 		</div>
 	</section>
