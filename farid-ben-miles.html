@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
+	<!-- Update by Claude (2026-12-05): footer titles Contact / Quick / Social are now <p> instead of <h4> (they are labels, not headings; SEO heading order). Same class, line-height 1.1 kept (as before), no visual change. -->
+	<!-- Update by Claude (2026-12-05), Farid: Lessons submenu labels (desktop + mobile) = "Music Lessons" (music-lessons.html) and "Guitar & Ukulele Lessons in Dresden" (before: "Guitar & Ukulele Lessons", "Private Lessons in Dresden"). -->
+	<!-- Update by Claude (2026-12-05), Farid: renamed pages lessons.html -> music-lessons.html and musical-projects.html -> live-music-projects-dresden.html; links, canonical and og:url updated (6). Menu label "Ukulele & Guitar Lessons" -> "Guitar & Ukulele Lessons" (2). -->
 	<!-- Update by Claude (2026-12-02): NEW PAGE. Solo project page "Farid Ben Miles" (one page, anchored sections: story, live video, album, concerts, booking).
 	     Same header, menu, footer, floating "Contact Me" box, cookie banner and video modal as lessons.html / index.html.
 	     Placeholders to replace are marked "PLACEHOLDER" in comments: concert dates, Bandcamp link check (album cover and 3 videos done 2026-12-02/03). -->
@@ -12,13 +15,14 @@
 	     new image band "Live at the Palais Sommer" with its video before "Upcoming concerts". -->
 	<!-- Update by Claude (2026-12-02, 4th version): no hover zoom on the non-clickable story photo; stage logos moved into "Upcoming concerts";
 	     bg9 section is now the booking section ("Let me show my music" / "Have me play live") with a new text. -->
-	<title>Farid Ben Miles | Guitarist &amp; Composer – Live Videos &amp; Concerts</title>
+	<!-- Update by Claude (2026-12-05), Farid: title = "Acoustic Guitarist & Composer | Cinematic World Fingerstyle" (his own signature; "Fingerstyle Guitarist" alone is very contested in Dresden). -->
+	<title>Farid Ben Miles – Acoustic Guitarist &amp; Composer | Cinematic World Fingerstyle</title>
 	<meta name="description" content="Farid Ben Miles, acoustic guitarist and composer in Dresden: cinematic world fingerstyle. Live videos, the album Going Overseas and concert booking.">
 	<link rel="canonical" href="https://faridbenmiles.com/farid-ben-miles.html">
 	<!-- Update by Claude (2026-12-04), Farid: preview (photo, title, text) when the link is shared on WhatsApp, Facebook... The photo needs its full address: it must be online at faridbenmiles.com/images/share/ -->
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Farid Ben Miles">
-	<meta property="og:title" content="Farid Ben Miles | Guitarist &amp; Composer – Live Videos &amp; Concerts">
+	<meta property="og:title" content="Farid Ben Miles – Acoustic Guitarist &amp; Composer | Cinematic World Fingerstyle">
 	<meta property="og:description" content="Farid Ben Miles, acoustic guitarist and composer in Dresden: cinematic world fingerstyle. Live videos, the album Going Overseas and concert booking.">
 	<meta property="og:url" content="https://dasq.github.io/fbm27/farid-ben-miles.html">
 	<meta property="og:image" content="https://dasq.github.io/fbm27/images/share/share-live.jpg">
@@ -115,10 +119,10 @@
 									<a role="button" tabindex="0" aria-haspopup="true" class="menu-parent">Lessons <i class="fas fa-caret-down submenu-icon"></i></a>
 									<ul class="sub_menu">
 										<li>
-											<a href="lessons.html">Ukulele &amp; Guitar Lessons</a>
+											<a href="music-lessons.html">Music Lessons</a>
 										</li>
 										<li>
-											<a href="guitar-ukulele-lessons-in-dresden.html">Private Lessons in Dresden</a>
+											<a href="guitar-ukulele-lessons-in-dresden.html">Guitar &amp; Ukulele Lessons in Dresden</a>
 										</li>
 									</ul>
 								</li>
@@ -129,7 +133,7 @@
 											<a href="farid-ben-miles.html">Farid Ben Miles</a>
 										</li>
 										<li>
-											<a href="musical-projects.html">Musical Projects</a>
+											<a href="live-music-projects-dresden.html">Musical Projects</a>
 										</li>
 									</ul>
 								</li>
@@ -190,10 +194,10 @@
 				<a role="button" tabindex="0" class="txt19 menu-parent">Lessons <i class="fas fa-caret-down submenu-icon"></i></a>
 				<ul class="sidebar_sub_menu">
 					<li>
-						<a href="lessons.html">Ukulele &amp; Guitar Lessons</a>
+						<a href="music-lessons.html">Music Lessons</a>
 					</li>
 					<li>
-						<a href="guitar-ukulele-lessons-in-dresden.html">Private Lessons in Dresden</a>
+						<a href="guitar-ukulele-lessons-in-dresden.html">Guitar &amp; Ukulele Lessons in Dresden</a>
 					</li>
 				</ul>
 			</li>
@@ -204,7 +208,7 @@
 						<a href="farid-ben-miles.html">Farid Ben Miles</a>
 					</li>
 					<li>
-						<a href="musical-projects.html">Musical Projects</a>
+						<a href="live-music-projects-dresden.html">Musical Projects</a>
 					</li>
 				</ul>
 			</li>
@@ -323,9 +327,10 @@
 	<!-- Featured live video (loads only when the play button is clicked) -->
 	<section class="section-video parallax100 my-music" id="live-video">
 		<div class="content-video t-center p-t-225 p-b-250">
-			<h2 class="tit4 t-center p-l-15 p-r-15 p-t-3">
+			<!-- Update by Claude (2026-12-05): video banner title is now <p> (same class): "Going Overseas" stays one H2, in the album section. -->
+			<p class="tit4 t-center p-l-15 p-r-15 p-t-3">
 				Going Overseas
-			</h2>
+			</p>
 			<p class="tit7 t-center p-l-15 p-r-15 p-t-15">
 				Live in the attic
 			</p>
@@ -564,7 +569,7 @@
 					<a href="https://wa.me/4915225173733?text=Hi%20Farid%2C%20I'd%20like%20to%20book%20a%20concert." target="_blank" rel="noopener" class="inline-link">WhatsApp</a>,
 					or <a href="" data-toggle="modal" data-target="#modal-calendar" class="inline-link">book a call</a>.
 				</p>
-				<a href="musical-projects.html" class="txtlink sec-cta">
+				<a href="live-music-projects-dresden.html" class="txtlink sec-cta">
 					Discover all my musical projects
 				</a>
 			</div>
@@ -635,9 +640,9 @@
 				<div class="row p-l-15 p-r-15">
 					<div class="col-sm-4 col-md-4 p-t-20 d-flex flex-column align-items-center">
 						<!-- - -->
-						<h4 class="txt13" id="contact-footer">
+						<p class="txt13" id="contact-footer" style="line-height: 1.1;">
 							Contact
-						</h4>
+						</p>
 
 						<ul class="m-b-20 m-t-33">
 							<li class="txt14 m-b-14">
@@ -663,9 +668,9 @@
 
 					<div class="quick-links col-sm-4 col-md-4 p-t-20 m-b-20 d-flex flex-column align-items-center">
 						<!-- - -->
-						<h4 class="txt13">
+						<p class="txt13" style="line-height: 1.1;">
 							Quick
-						</h4>
+						</p>
 
 						<!-- Update by Claude (2026-12-04): Quick links match the new menu (were Home, Live Concerts, Private Lessons, Videos). -->
 						<div class="m-b-5 m-t-33">
@@ -679,7 +684,7 @@
 							</a>
 						</div>
 						<div class="m-b-5">
-							<a href="musical-projects.html" class="txt15 c-white">
+							<a href="live-music-projects-dresden.html" class="txt15 c-white">
 								Musical Projects
 							</a>
 						</div>
@@ -697,9 +702,9 @@
 
 					<div class="social-links col-sm-4 col-md-4 p-t-20 d-flex flex-column align-items-center">
 						<!-- Social Links -->
-						<h4 class="txt13">
+						<p class="txt13" style="line-height: 1.1;">
 							Social
-						</h4>
+						</p>
 
 						<ul class="m-b-20 m-t-33">
 							<li class="txt14 m-b-14">

@@ -1,34 +1,53 @@
-/* --- Karla --- */
+/* Update by Claude (2026-12-07), Farid: new font Satoshi (Fontshare, self-hosted, ITF Free Font License) for the whole site, easier to read.
+   Only 3 files: Medium (text), Bold (titles, bold words), Medium Italic (quotes, subtitles). Before: Lora + Karla (6 files, kept in fonts/Lora and fonts/Karla).
+   The old names (Karla, KarlaBold, Lora, LoraSemiBold...) are kept as aliases, so util.css, main.css and the pages need no other change.
+   Previous version of this block: originals/2026-12-07/main-before-satoshi.css
+   Update by Claude (2026-12-07, 2nd step), Farid: bold words inside the text use Satoshi Black (before: Bold, too close to the Medium text). Titles stay in Bold. */
+/* --- Satoshi (old name Karla) --- */
 @font-face {
   font-family: 'Karla';
-  src: url('../fonts/Karla/Karla-Regular.woff2') format('woff2');
+  src: url('../fonts/satoshi/Satoshi-Medium.woff2') format('woff2');
+  font-weight: 100 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Karla';
+  src: url('../fonts/satoshi/Satoshi-Black.woff2') format('woff2');
+  font-weight: 700 900;
   font-display: swap;
 }
 @font-face {
   font-family: 'KarlaItalic';
-  src: url('../fonts/Karla/Karla-Italic.woff2') format('woff2');
+  src: url('../fonts/satoshi/Satoshi-MediumItalic.woff2') format('woff2');
   font-display: swap;
 }
 @font-face {
   font-family: 'KarlaBold';
-  src: url('../fonts/Karla/Karla-Bold.woff2') format('woff2');
+  src: url('../fonts/satoshi/Satoshi-Bold.woff2') format('woff2');
   font-display: swap;
 }
 
-/* --- Lora --- */
+/* --- Satoshi (old name Lora) --- */
 @font-face {
   font-family: 'Lora';
-  src: url('../fonts/Lora/Lora-Regular.woff2') format('woff2');
+  src: url('../fonts/satoshi/Satoshi-Medium.woff2') format('woff2');
+  font-weight: 100 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lora';
+  src: url('../fonts/satoshi/Satoshi-Black.woff2') format('woff2');
+  font-weight: 700 900;
   font-display: swap;
 }
 @font-face {
   font-family: 'LoraSemiBold';
-  src: url('../fonts/Lora/Lora-SemiBold.woff2') format('woff2');
+  src: url('../fonts/satoshi/Satoshi-Bold.woff2') format('woff2');
   font-display: swap;
 }
 @font-face {
   font-family: 'LoraItalic';
-  src: url('../fonts/Lora/Lora-Italic.woff2') format('woff2');
+  src: url('../fonts/satoshi/Satoshi-MediumItalic.woff2') format('woff2');
   font-display: swap;
 }
 
@@ -1841,3 +1860,51 @@ a.sec-cta { display: inline-block; }
 }
 /* link of the cookie banner: dark red and underlined, easier to read (before: grey) */
 #cookie-banner p a { color: #5C1417; text-decoration: underline; }
+
+/* Update by Claude (2026-12-07), Farid: phones (576px and less), easier to read.
+   - images and texts have the same width, with the same 20px margin on every page
+     (before: fixed widths from util.css: images 320px, texts 310-380px, 35-40px from the edges on index, lessons and Dresden; 15px on the other pages)
+   - main text 17px (before 15px) and aligned left (before centered: long centered paragraphs are hard to read).
+     Short lines (key points with an icon, "Check out the FAQ", "New dates...", address) stay centered. Titles, quotes and banners are not changed.
+   Desktop and tablet are not changed. */
+@media (max-width: 576px) {
+	.container { padding-left: 20px; padding-right: 20px; }
+	.section-welcome .p-around8 { padding-left: 0; padding-right: 0; }
+	.section-welcome .col-md-4 img { width: 100% !important; }
+	.wrap-text-blo1 { width: auto; }
+	section p:not([class*="tit"]):not([class*="txt"]):not(.timeline-sub):not(.timeline-extra):not(.signup-note):not(.small):not(.quote-author):not(.sec-cta) {
+		font-size: 17px; line-height: 1.65; text-align: left;
+	}
+	.key-points p, #more-lessons p, #no-concerts p, #address p { text-align: center !important; }
+}
+
+/* Update by Claude (2026-12-07), Farid: FAQ of the Dresden page as an accordion (one column, white boxes, + / - sign).
+   HTML: <details class="faq-item"><summary><h4>question</h4></summary><p>answer</p></details>. Before: 2 columns, questions 28px with wide letter spacing.
+   Only the FAQ with the class "sec" (Dresden page); the paused workshops page keeps its old FAQ. */
+/* Update by Claude (2026-12-07, groups): one list (.faq-list) with 3 group titles (.faq-group) instead of 2 Bootstrap columns. */
+.section-faq.sec .faq-list { max-width: 820px; margin: 0 auto; }
+.section-faq.sec .faq-group { font-family: KarlaBold, sans-serif; font-size: 15px; letter-spacing: 2px; text-transform: uppercase; color: #5C1417; margin: 34px 0 12px 4px; }
+.section-faq.sec .faq-block:first-child .faq-group { margin-top: 0; }
+/* Update by Claude (2026-12-07, 2 columns), Farid: from 992px, Getting started + Prices & booking on the left, The lessons on the right. Phones and tablets keep 1 column. */
+@media (min-width: 992px) {
+	.section-faq.sec .faq-list { max-width: 1100px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; column-gap: 30px; align-items: start; }
+	.section-faq.sec .faq-start { grid-column: 1; grid-row: 1; }
+	.section-faq.sec .faq-prices { grid-column: 1; grid-row: 2; }
+	.section-faq.sec .faq-lessons { grid-column: 2; grid-row: 1 / span 2; }
+	.section-faq.sec .faq-lessons .faq-group { margin-top: 0; }
+}
+.section-faq.sec details.faq-item { margin: 0 0 10px; background-color: #fff; border-radius: 10px; box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
+.section-faq.sec details.faq-item summary { list-style: none; cursor: pointer; position: relative; padding: 18px 56px 18px 22px; }
+.section-faq.sec details.faq-item summary::-webkit-details-marker { display: none; }
+.section-faq.sec details.faq-item summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-family: KarlaBold, sans-serif; font-size: 26px; line-height: 1; color: #5C1417; }
+.section-faq.sec details.faq-item[open] summary::after { content: "\2013"; }
+.section-faq.sec details.faq-item summary:focus-visible { outline: 2px solid #5C1417; outline-offset: 2px; border-radius: 10px; }
+.section-faq.sec details.faq-item summary h4.txt6 { display: inline; margin: 0; font-family: KarlaBold, sans-serif; font-size: 19px; line-height: 1.35; letter-spacing: 0; color: #2A211E; }
+.section-faq.sec details.faq-item p { margin: 0; padding: 0 22px 20px; font-size: 16px; line-height: 1.65; }
+.section-faq.sec .faq-more { margin-top: 24px; text-align: center !important; }
+@media (max-width: 576px) {
+	.section-faq.sec details.faq-item summary { padding: 16px 48px 16px 18px; }
+	.section-faq.sec details.faq-item summary::after { right: 18px; }
+	.section-faq.sec details.faq-item summary h4.txt6 { font-size: 17px; }
+	.section-faq.sec details.faq-item p { padding: 0 18px 18px; font-size: 17px; }
+}

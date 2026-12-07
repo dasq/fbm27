@@ -306,15 +306,20 @@ TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT
 /*[ Title ]
 -----------------------------------------------------------
 */
+/* Update by Claude (2026-12-05), Farid: big banner titles 90px -> 72px on large screens (so "About Farid Ben Miles" fits on one line). Smaller screens keep their own sizes (60/40/26px). */
 .tit1 {
 	font-family: KarlaBold;
 	font-weight: 700;
-	font-size: 90px;
+	font-size: 72px;
 	line-height: 1.1;
 	color: white;
 	text-transform: uppercase;
 	letter-spacing: 10px;
 	word-spacing: 10px;
+}
+/* Update by Claude (2026-12-05), Farid: between 1042 and 1140px the 72px titles are a bit too wide ("About Farid Ben Miles" went on 2 lines), so they use the tablet size (60px) there too. */
+@media (min-width: 1042px) and (max-width: 1140px) {
+	.tit1 {font-size: 60px;}
 }
 .page-banner .tit1 {
 	margin-top: 210px;
