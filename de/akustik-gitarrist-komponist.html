@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+	<meta charset="UTF-8">
+	<!-- Update by Claude (2026-12-08), Farid: NEW German version of acoustic-guitarist-composer.html (same layout, text translated with "du", German title/description/alt texts, lang="de", canonical + hreflang en/de/x-default).
+	     Paths to css/js/images get "../" because this page is in the /de/ folder. Links go to the German pages that exist and to the English pages for the others.
+	     Quote band: the German original of Ingo Zimmer's quote is used here. Title keeps "Cinematic World Fingerstyle" (Farid's signature) and avoids "Fingerstyle-Gitarrist" (very contested in Dresden). -->
+
+	<!-- Update by Claude (2026-12-08): "Über mich" links (menu desktop + mobile, footer) now go to the new German page ueber-mich.html (before: ../about.html). -->
+	<!-- Update by Claude (2026-12-08): "Kontakt" links (menu desktop + mobile, footer) now go to the new German page kontakt.html (before: ../contact.html). -->
+	<!-- Update by Claude (2026-12-08): logo, "Startseite" (menu desktop + mobile) and footer link now go to the new German homepage de/index.html (before: ../index.html, English). -->
+	<title>Farid Ben Miles – Akustik-Gitarrist &amp; Komponist | Cinematic World Fingerstyle</title>
+	<meta name="description" content="Farid Ben Miles, Akustik-Gitarrist und Komponist in Dresden: Cinematic World Fingerstyle. Live-Videos, das Album Going Overseas und Konzertbuchung.">
+	<link rel="canonical" href="https://faridbenmiles.com/de/akustik-gitarrist-komponist.html">
+	<!-- Update by Claude (2026-12-08): language versions of this page for Google (hreflang). x-default = English. -->
+	<link rel="alternate" hreflang="en" href="https://faridbenmiles.com/acoustic-guitarist-composer.html">
+	<link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/akustik-gitarrist-komponist.html">
+	<link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/acoustic-guitarist-composer.html">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Farid Ben Miles">
+	<meta property="og:locale" content="de_DE">
+	<meta property="og:title" content="Farid Ben Miles – Akustik-Gitarrist &amp; Komponist | Cinematic World Fingerstyle">
+	<meta property="og:description" content="Farid Ben Miles, Akustik-Gitarrist und Komponist in Dresden: Cinematic World Fingerstyle. Live-Videos, das Album Going Overseas und Konzertbuchung.">
+	<meta property="og:url" content="https://dasq.github.io/fbm27/de/akustik-gitarrist-komponist.html">
+	<meta property="og:image" content="https://dasq.github.io/fbm27/images/share/share-live.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Farid Ben Miles spielt live Akustikgitarre auf einem Dachboden in Dresden">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" type="image/png" href="../images/icons/favicon.png"/>
+	<link rel="stylesheet" type="text/css" href="../coverage/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="../coverage/fontawesome.css">
+	<link rel="stylesheet" type="text/css" href="../coverage/util.css">
+	<link rel="stylesheet" type="text/css" href="../coverage/main.css">
+
+	<style>
+		.photo-placeholder {
+			width: 100%;
+			aspect-ratio: 3 / 2;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: flex-start;
+			padding: 30px 20px;
+			background-color: #DBD7D2;
+			border: 2px dashed #5C1417;
+			color: #2A211E;
+			font-family: Lora, serif;
+			font-size: 15px;
+			text-align: center;
+		}
+		.photo-placeholder.text-bottom { justify-content: flex-end; }
+		.photo-placeholder.square { aspect-ratio: 1 / 1; max-width: 360px; margin: 0 auto; }
+		.photo-placeholder b { font-family: KarlaBold, sans-serif; text-transform: uppercase; letter-spacing: 2px; color: #5C1417; margin-bottom: 8px; }
+		/* Upcoming concerts list (acoustic-guitarist-composer.html) */
+		.concert-list { list-style: none; max-width: 700px; margin: 0 auto 20px; padding: 0; }
+		.concert-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 15px 10px; border-bottom: 1px solid #DBD7D2; text-align: left; }
+		.concert-date { font-family: KarlaBold, sans-serif; text-transform: uppercase; letter-spacing: 2px; color: #5C1417; min-width: 130px; }
+		.concert-place { flex: 1; font-family: Lora, serif; }
+		.stage-logos img { width: 135px; height: 60px; object-fit: contain; margin: 10px 15px; }
+
+		.stage-logos { margin-bottom: -10px; }
+		.section-intro { height: auto !important; }
+
+		.bandcamp-embed { width: 100%; max-width: 350px; margin: 0 auto; }
+		.bandcamp-embed iframe { border: 0; width: 100%; height: 470px; display: block; }
+		.bandcamp-consent { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(219, 215, 210, 0.95); }
+		.bandcamp-consent:not(.show) { display: none !important; }
+		.bandcamp-consent { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; background-color: #DBD7D2; text-align: center; font-family: Lora, serif; color: #2A211E; }
+		.bandcamp-consent b { font-family: KarlaBold, sans-serif; text-transform: uppercase; letter-spacing: 2px; color: #5C1417; margin-bottom: 10px; }
+		.bandcamp-consent button { background-color: #5C1417; color: white; border: none; padding: 8px 16px; margin-top: 10px; cursor: pointer; font-size: 14px; border-radius: 5px; }
+		.bandcamp-consent button:hover { background-color: #4a1013; }
+
+		.header-intro.parallax100.quote-whangarei { background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url('../images/background/faridbenmiles-brigittesland-whangarei-1920.webp'); background-size: cover; background-position: center; }
+		.quote-author { font-family: KarlaBold, sans-serif; text-transform: uppercase; letter-spacing: 2px; font-size: 14px; color: #fff; }
+
+		.story-photo { max-width: 400px; margin: 0 auto; }
+		@media (max-width: 767px) { .story-photo { max-width: 300px; } }
+	</style>
+
+	<style>
+		.menu-parent { cursor: pointer; }
+	</style>
+	<!-- Update by Claude (2026-12-08): on phones the newsletter button is 100px wide; "ANMELDEN" is longer than "SIGN-UP", so no letter spacing there (otherwise the word is cut). -->
+	<style>
+		@media (max-width: 768px) { #mc-embedded-subscribe { letter-spacing: 0; } }
+	</style>
+	<!-- Update by Claude (2026-12-08), Farid: German button labels are longer ("Angebot anfragen", "Lass uns sprechen"): on computers the button (fixed 255px) now grows with its text and keeps 25px on each side. Phones unchanged. -->
+	<style>
+		@media (min-width: 769px) { .btn1.size6 { width: auto; min-width: 255px; padding-left: 25px; padding-right: 25px; } }
+	</style>
+</head>
+<body >
+
+	<header>
+		<!-- Header desktop -->
+		<div class="wrap-menu-header gradient1 trans-0-4">
+			<div class="container h-full">
+				<div class="wrap_header trans-0-3">
+					<!-- Logo -->
+					<div class="logo">
+						<a href="index.html">
+							<img width="43" height="60" src="../images/icons/logo-head-white-180.png" alt="Logo von Farid Ben Miles" data-logofixed="../images/icons/logo-head-white-180.png">
+						</a>
+					</div>
+
+					<!-- Menu -->
+					<div class="wrap_menu p-l-45 p-l-0-xl">
+						<nav class="menu">
+							<ul class="main_menu">
+								<li>
+									<a href="index.html">Startseite</a>
+								</li>
+								<li>
+									<a role="button" tabindex="0" aria-haspopup="true" class="menu-parent">Unterricht <i class="fas fa-caret-down submenu-icon"></i></a>
+									<ul class="sub_menu">
+										<li>
+											<a href="musikunterricht.html">Musikunterricht</a>
+										</li>
+										<li>
+											<a href="gitarren-ukulele-unterricht-dresden.html">Gitarren- &amp; Ukulele-Unterricht in Dresden</a>
+										</li>
+									</ul>
+								</li>
+								<li>
+									<a role="button" tabindex="0" aria-haspopup="true" class="menu-parent">Musik <i class="fas fa-caret-down submenu-icon"></i></a>
+									<ul class="sub_menu">
+										<li>
+											<a href="akustik-gitarrist-komponist.html">Farid Ben Miles</a>
+										</li>
+										<li>
+											<a href="live-musik-projekte-dresden.html">Live-Musik-Projekte</a>
+										</li>
+									</ul>
+								</li>
+								<li>
+									<a href="ueber-mich.html">Über mich</a>
+								</li>
+								<li>
+									<a href="kontakt.html">Kontakt</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+
+					<!-- Social -->
+					<div class="social flex-w flex-l-m p-r-20">
+						<a href="https://instagram.com/faridbenmiles" target="_blank" aria-label="Zu meiner Instagram-Seite"><i class="fa fa-instagram m-r-13" aria-hidden="true"></i></a>
+						<a href="https://youtube.com/faridbenmiles" target="_blank" aria-label="Zu meinem YouTube-Kanal"><i class="fa fa-youtube m-r-13 m-l-13" aria-hidden="true"></i></a>
+						<a href="https://bandcamp.com/faridbenmiles" target="_blank" aria-label="Zu meiner Bandcamp-Seite"><i class="fa fa-bandcamp m-r-13 m-l-13" aria-hidden="true"></i></a>
+						<a href="https://facebook.com/faridbenmiles" target="_blank" aria-label="Zu meiner Facebook-Seite"><i class="fa fa-facebook m-r-13 m-l-13" aria-hidden="true"></i></a>
+
+						<!-- Language Switcher -->
+						<div class="language-switcher m-l-13">
+							<a href="#" class="language-dropdown">
+								<img width="20" height="12" src="../images/logos/flag-deu.svg" alt="Deutsch" class="flag-icon"> <i class="fas fa-caret-down submenu-icon arrow-down"></i>
+							</a>
+							  <ul class="language-options">
+								<!-- Update by Claude (2026-12-08): English = same page in English. -->
+								<li class><a href="../acoustic-guitarist-composer.html" hreflang="en" lang="en"><img width="20" height="10" src="../images/logos/flag-eng.svg" alt="English" class="flag-icon"> English</a></li> 
+								<li><a href="/fr/"><img width="20" height="13" src="../images/logos/flag-fra.svg" alt="Französisch" class="flag-icon"> Français</a></li> 
+							  </ul>
+							
+						</div>
+						
+						
+						<button class="btn-show-sidebar m-l-33 trans-0-4" aria-label="Menü öffnen"></button>
+					</div>
+					 
+					 
+				</div>
+			</div>
+		</div>
+	</header>
+	
+	
+
+	<!-- Sidebar -->
+	<aside class="sidebar trans-0-4 bg1">
+		<!-- Button Hide sidebar -->
+		<button class="btn-hide-sidebar" aria-label="Menü schließen"><i class="fas fa-times"></i></button>
+
+		<!-- - -->
+		<ul class="menu-sidebar p-t-95 p-b-70">
+			<li class="t-center m-b-13">
+				<a href="index.html" class="txt19">Startseite</a>
+			</li>
+			<li class="t-center m-b-13">
+				<a role="button" tabindex="0" class="txt19 menu-parent">Unterricht <i class="fas fa-caret-down submenu-icon"></i></a>
+				<ul class="sidebar_sub_menu">
+					<li>
+						<a href="musikunterricht.html">Musikunterricht</a>
+					</li>
+					<li>
+						<a href="gitarren-ukulele-unterricht-dresden.html">Gitarren- &amp; Ukulele-Unterricht in Dresden</a>
+					</li>
+				</ul>
+			</li>
+			<li class="t-center m-b-13">
+				<a role="button" tabindex="0" class="txt19 menu-parent">Musik <i class="fas fa-caret-down submenu-icon"></i></a>
+				<ul class="sidebar_sub_menu">
+					<li>
+						<a href="akustik-gitarrist-komponist.html">Farid Ben Miles</a>
+					</li>
+					<li>
+						<a href="live-musik-projekte-dresden.html">Live-Musik-Projekte</a>
+					</li>
+				</ul>
+			</li>
+			<li class="t-center m-b-13">
+				<a href="ueber-mich.html" class="txt19">Über mich</a>
+			</li>
+			<li class="t-center">
+				<a href="kontakt.html" class="txt19 sidebar-contact">
+					Kontakt
+				</a>
+			</li>
+		</ul>
+		<a href="kontakt.html" class="btn3 flex-c-m size13 txt19 trans-0-4 m-l-r-auto c-white" data-toggle="modal" data-target="#modal-calendar">
+			Termin buchen <i class="m-l-10 fas fa-calendar-alt"></i>
+		</a>
+	</aside>
+
+	<main>
+
+	<!-- Title Page -->
+	<section class="section-slide">
+		<div class="page-banner banner-btn">
+			<img
+			  class="home-banner-img"
+			  src="../images/background/faridbenmiles-live-in-the-attic-dresden-3-1280.jpg"
+			  srcset="
+				../images/background/faridbenmiles-live-in-the-attic-dresden-3-480.jpg 480w,
+				../images/background/faridbenmiles-live-in-the-attic-dresden-3-768.jpg 768w,
+				../images/background/faridbenmiles-live-in-the-attic-dresden-3-1280.jpg 1280w,
+				../images/background/faridbenmiles-live-in-the-attic-dresden-3-1080.jpg 1617w"
+			  sizes="100vw"
+			  alt="Farid Ben Miles spielt live Akustikgitarre auf dem Dachboden in Dresden"
+			  style="object-position: center 25%;"
+			  fetchpriority="high"
+			  width="1617"
+			  height="1080"
+			>
+			<div class="wrap-content-slide1 sizefull flex-col-c-m p-l-15 p-r-15 p-t-150 p-b-100">
+				<span class="tit1 t-center m-b-0">
+					<b>Farid Ben Miles</b>
+				</span>
+				<h1 class="subtit1">
+					Akustik-Gitarrist &amp; Komponist
+					<br>Cinematic World Fingerstyle
+				</h1>
+				<div class="p-t-20">
+					<div class="d-flex justify-content-center align-items-center">
+						<a href="#booking" class="btn1 flex-c-m size6 txt3">
+							Konzert buchen <i class="m-l-10 fas fa-calendar-alt"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Floating Contact Me -->
+	<div id="toc-container">
+		<button id="toc-toggle">Kontakt <i class="fa fa-comment-dots"></i> <span class="hideit"></span></button>
+		<nav id="floating-toc" class="hidden">
+			<ul>
+				<li><a href="https://wa.me/4915225173733?text=Hallo%20Farid%2C%20ich%20w%C3%BCrde%20gern%20mit%20dir%20sprechen!" target="_blank" rel="noopener"><i class="fa fa-whatsapp"></i> WhatsApp</a></li>
+				<li><a href="mailto:faridbenmiles@gmail.com"><i class="fa fa-envelope"></i> E-Mail</a></li>
+				<li><a href="tel:+49 152 2517 3733"><i class="fa fa-phone-alt"></i> Telefon</a></li>
+				<li><a href="" data-toggle="modal" data-target="#modal-calendar"><i class="fa fa-calendar-alt"></i> Kalender</a></li>
+			</ul>
+		</nav>
+	</div>
+	
+
+	<!-- My story -->
+	<section class="section-welcome bg1 sec" id="my-story">
+		<div class="container">
+			<div class="row d-flex align-items-center sec-cols">
+				<div class="col-md-6 p-b-30">
+					<div class="wrap-text-welcome t-center">
+						<span class="tit2 t-center">
+							Mit dem Ohr unterwegs
+						</span>
+						<h2 class="tit3 t-center m-t-5 sec-head">
+							Mein Soloprojekt
+						</h2>
+						<p class="m-b-0">
+							Nur mit einer Akustikgitarre nehme ich dich gern mit auf eine Reise.
+							Meine Musik besteht aus den Orten, an denen ich gelebt habe, und den Menschen, die ich unterwegs getroffen habe: klassische Gitarre in Paris, Jazz in New Orleans und Boston, Straßenmusik in London, Wellington und Melbourne, und jetzt mein Zuhause in Dresden.<br><br>
+							Ich nenne es <strong>Cinematic World Fingerstyle</strong>: Instrumentalstücke, in denen berberische und mediterrane Wurzeln auf Folk, Jazz und klassische Gitarre treffen. Jedes Stück ist eine kleine Landschaft, in der du frei umherwandern kannst.
+						</p>
+						<a href="#album" class="txtlink sec-cta">Hör dir meine Musik an <i class="fas fa-caret-down submenu-icon"></i></a>
+					</div>
+				</div>
+				<div class="col-md-6 p-b-30">
+					<div class="blo1 bo-rad-5 story-photo">
+						<img src="../images/photos/faridbenmiles-live-banfffilmfestival-square-720.webp"
+						 srcset="
+				../images/photos/faridbenmiles-live-banfffilmfestival-square-320.webp 320w,
+				../images/photos/faridbenmiles-live-banfffilmfestival-square-480.webp 480w,
+				../images/photos/faridbenmiles-live-banfffilmfestival-square-720.webp 720w"
+						 sizes="(max-width: 767px) 300px, 400px"
+						 width="720" height="720" loading="lazy" decoding="async"
+						 alt="Farid Ben Miles spielt in der Abenddämmerung Akustikgitarre auf einer Open-Air-Bühne beim Banff Mountain Film Festival" class="bo-rad-5" style="width: 100%; height: auto;">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Featured live video (loads only when the play button is clicked) -->
+	<section class="section-video parallax100 my-music" id="live-video">
+		<div class="content-video t-center p-t-225 p-b-250">
+			<p class="tit4 t-center p-l-15 p-r-15 p-t-3">
+				Going Overseas
+			</p>
+			<p class="tit7 t-center p-l-15 p-r-15 p-t-15">
+				Live auf dem Dachboden
+			</p>
+			<div class="btn-play ab-center size16 hov-pointer m-l-r-auto m-t-43 m-b-33" data-toggle="modal" data-target="#modal-video-01" role="button" aria-label="Videos von Going Overseas abspielen">
+				<div class="flex-c-m sizefull bo-cir bgwhite color1 hov1 trans-0-4">
+					<i class="fa fa-play fs-18 m-l-2" aria-hidden="true"></i>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Album -->
+	<section class="section-welcome bg1 sec" id="album">
+		<div class="container">
+			<div class="row d-flex align-items-center sec-cols">
+				<div class="col-md-6 p-b-30">
+					<div class="bandcamp-embed" id="bandcamp-player" data-src="https://bandcamp.com/EmbeddedPlayer/album=551000062/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/">
+						<div class="position-relative bo-rad-5">
+							<img src="../images/album-going-overseas-cover-400.webp"
+							 srcset="
+				../images/album-going-overseas-cover-350.webp 350w,
+				../images/album-going-overseas-cover-400.webp 400w"
+							 sizes="350px" width="400" height="400" loading="lazy" decoding="async"
+							 alt="Cover des Albums Going Overseas von Farid Ben Miles" class="bo-rad-5" style="width: 100%; height: auto; display: block;">
+							<div class="btn-play album-btn-play size16 hov-pointer" id="bandcamp-play" role="button" tabindex="0" aria-label="Album Going Overseas abspielen (Bandcamp-Player)">
+								<div class="flex-c-m sizefull bo-cir bgwhite color1 hov1 trans-0-4">
+									<i class="fa fa-play fs-18 m-l-2" aria-hidden="true"></i>
+								</div>
+							</div>
+							<div class="bandcamp-consent bo-rad-5" id="bandcamp-consent">
+								<b>Going Overseas</b>
+								<p>Diese Musik liegt auf Bandcamp. Bist du einverstanden?</p>
+								<button type="button" id="bandcamp-accept">Akzeptieren</button>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6 p-b-30">
+					<div class="wrap-text-welcome t-center">
+						<span class="tit2 t-center">
+							Eigene Musik
+						</span>
+						<h2 class="tit3 t-center m-t-5 sec-head">
+							Going Overseas
+						</h2>
+						<p class="m-b-20">
+							Mein Album <strong>Going Overseas</strong> versammelt eigene Kompositionen für Solo-Akustikgitarre, unterwegs geschrieben.
+							Setz die Kopfhörer auf, schließ die Augen und lass dich von der Gitarre woandershin tragen.
+						</p>
+						<div class="d-flex justify-content-center flex-w sec-btns">
+							<!-- PLACEHOLDER: check the Bandcamp link (album page if possible). -->
+							<a href="https://faridbenmiles.bandcamp.com/" target="_blank" rel="noopener" class="btn1 flex-c-m txt3 m-10" style="width: auto; height: 60px; padding: 0 30px;">
+								Anhören / Kaufen auf Bandcamp <i class="m-l-10 fa fa-bandcamp"></i>
+							</a>
+						</div>
+						<a href="https://soundcloud.com/faridbenmiles" target="_blank" rel="noopener" class="txtlink sec-cta">
+							Rohfassungen von unterwegs auf SoundCloud
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Videos: 3 selected videos, best first (each loads only when its play button is clicked) -->
+	<section class="section-welcome bg9 sec" id="videos">
+		<div class="container t-center">
+			<span class="tit2 t-center">
+				Anschauen
+			</span>
+			<h2 class="tit3 t-center m-t-5 sec-head">
+				Sologitarre im Video
+			</h2>
+			<div class="row sec-cols">
+				<div class="col-md-4 t-center p-b-30">
+					<div class="blo1 position-relative bo-rad-5 hov-img-zoom">
+						<img src="../images/photos/faridbenmiles-tradivan-thumbnail-640.webp"
+						     srcset="
+				../images/photos/faridbenmiles-tradivan-thumbnail-320.webp 320w,
+				../images/photos/faridbenmiles-tradivan-thumbnail-640.webp 640w,
+				../images/photos/faridbenmiles-tradivan-thumbnail-1280.webp 1280w"
+						     sizes="(max-width: 767px) 100vw, 370px"
+						     width="1280" height="720" loading="lazy" decoding="async"
+						     alt="Farid Ben Miles spielt Tradivan auf der Akustikgitarre, live auf einem gemütlichen Dachboden" class="bo-rad-5" style="height: auto;">
+						<div class="btn-play album-btn-play size16 hov-pointer" data-toggle="modal" data-target="#modal-video-02" role="button" aria-label="Video Tradivan abspielen (Farid Ben Miles)">
+							<div class="flex-c-m sizefull bo-cir bgwhite color1 hov1 trans-0-4">
+								<i class="fa fa-play fs-18 m-l-2" aria-hidden="true"></i>
+							</div>
+						</div>
+					</div>
+					<h3 class="txt5 m-t-15 m-b-5">Tradivan – Farid Ben Miles</h3>
+					<p class="descriptif">Wo Caravan auf Misirlou trifft: eine Hommage an meine Jugend zwischen zwei Kulturen</p>
+				</div>
+				<div class="col-md-4 t-center p-b-30">
+					<div class="blo1 position-relative bo-rad-5 hov-img-zoom">
+						<img src="../images/photos/faridbenmiles-traditions-thumbnail-640.webp"
+						     srcset="
+				../images/photos/faridbenmiles-traditions-thumbnail-320.webp 320w,
+				../images/photos/faridbenmiles-traditions-thumbnail-640.webp 640w,
+				../images/photos/faridbenmiles-traditions-thumbnail-1280.webp 1280w"
+						     sizes="(max-width: 767px) 100vw, 370px"
+						     width="1280" height="720" loading="lazy" decoding="async"
+						     alt="Farid Ben Miles spielt Traditions auf der Akustikgitarre in einem Garten" class="bo-rad-5" style="height: auto;">
+						<div class="btn-play album-btn-play size16 hov-pointer" data-toggle="modal" data-target="#modal-video-03" role="button" aria-label="Video Traditions abspielen (Farid Ben Miles)">
+							<div class="flex-c-m sizefull bo-cir bgwhite color1 hov1 trans-0-4">
+								<i class="fa fa-play fs-18 m-l-2" aria-hidden="true"></i>
+							</div>
+						</div>
+					</div>
+					<h3 class="txt5 m-t-15 m-b-5">Traditions – Farid Ben Miles</h3>
+					<p class="descriptif">Das allererste Stück, das ich für Going Overseas geschrieben habe, in Neuseeland</p>
+				</div>
+				<div class="col-md-4 t-center p-b-30">
+					<div class="blo1 position-relative bo-rad-5 hov-img-zoom">
+						<img src="../images/photos/faridbenmiles-tobuildahome-thumbnail-640.webp"
+						     srcset="
+				../images/photos/faridbenmiles-tobuildahome-thumbnail-320.webp 320w,
+				../images/photos/faridbenmiles-tobuildahome-thumbnail-640.webp 640w,
+				../images/photos/faridbenmiles-tobuildahome-thumbnail-1280.webp 1280w"
+						     sizes="(max-width: 767px) 100vw, 370px"
+						     width="1280" height="720" loading="lazy" decoding="async"
+						     alt="Farid Ben Miles spielt To Build a Home auf der Akustikgitarre in einem Studio" class="bo-rad-5" style="height: auto;">
+						<div class="btn-play album-btn-play size16 hov-pointer" data-toggle="modal" data-target="#modal-video-04" role="button" aria-label="Video To Build a Home abspielen (The Cinematic Orchestra)">
+							<div class="flex-c-m sizefull bo-cir bgwhite color1 hov1 trans-0-4">
+								<i class="fa fa-play fs-18 m-l-2" aria-hidden="true"></i>
+							</div>
+						</div>
+					</div>
+					<h3 class="txt5 m-t-15 m-b-5">To Build a Home – The Cinematic Orchestra</h3>
+					<p class="descriptif">Mein eigenes Instrumental-Arrangement eines der schönsten Songs überhaupt</p>
+				</div>
+			</div>
+			<!-- Small link for fans. Easy to remove: delete this <a> block. -->
+			<a href="https://youtube.com/faridbenmiles" target="_blank" rel="noopener" class="txtlink sec-cta">
+				Mehr auf YouTube<i class="m-l-10 fa fa-youtube" aria-hidden="true"></i>
+			</a>
+		</div>
+	</section>
+
+	<!-- Image band: live at the Palais Sommer (video loads only when the play button is clicked) -->
+	<section id="live-palais-sommer">
+		<div class="header-intro parallax100 t-center palais-sommer">
+		<div class="content-video p-t-225 p-b-250">
+			<h2 class="tit4 t-center p-l-15 p-r-15">
+				Tree Song
+			</h2>
+			<p class="tit7 t-center p-l-15 p-r-15 p-t-15">
+				Live beim Palais Sommer
+			</p>
+			<div class="btn-play ab-center size16 hov-pointer m-l-r-auto m-t-43 m-b-33" data-toggle="modal" data-target="#modal-video-05" role="button" aria-label="Video Tree Song abspielen, live beim Palais Sommer">
+				<div class="flex-c-m sizefull bo-cir bgwhite color1 hov1 trans-0-4">
+					<i class="fa fa-play fs-18 m-l-2" aria-hidden="true"></i>
+				</div>
+			</div>
+		</div>
+		</div>
+	</section>
+
+	<!-- Upcoming concerts.
+	     HOW TO UPDATE: add one <li> per concert in the list below (copy an existing one), with data-date="YYYY-MM-DD".
+	     Concerts whose date is past are hidden automatically. If no concert is left, the "New dates coming soon" block is shown instead. -->
+	<section class="section-welcome bg1 sec" id="concerts">
+		<div class="container t-center">
+			<!-- Update by Claude (2026-12-08): to add a concert, copy this model between <ul> and </ul> (data-date = YYYY-MM-DD):
+				<li data-date="2027-01-23">
+					<span class="concert-date">23. Jan. 2027</span>
+					<span class="concert-place"><strong>Name des Ortes</strong>, Dresden</span>
+					<a href="https://..." target="_blank" rel="noopener" class="txtlink">Infos &amp; Tickets</a>
+				</li>
+			-->
+			<span class="tit2 t-center">
+				Komm vorbei und hör zu
+			</span>
+			<h2 class="tit3 t-center m-t-5 sec-head">
+				Nächste Konzerte
+			</h2>
+			<ul class="concert-list" id="concert-list">
+			</ul>
+			<!-- Shown automatically when there is no upcoming concert -->
+			<div id="no-concerts" style="display: none;">
+				<p class="m-b-20">
+					Neue Termine folgen bald. Willst du sie als Erstes erfahren? Abonniere meinen <a href="#mc-embedded-subscribe-form" class="inline-link">Newsletter <i class="fas fa-caret-down submenu-icon"></i></a>
+					oder folge mir auf <a href="https://instagram.com/faridbenmiles" target="_blank" rel="noopener" class="inline-link">Instagram</a>.
+				</p>
+			</div>
+			<p class="m-t-15">
+				Möchtest du ein Konzert in deiner Stadt, deiner Location oder deinem Wohnzimmer? <a href="#booking" class="inline-link">Frag mich an <i class="fas fa-caret-down submenu-icon"></i></a>
+			</p>
+			<h3 class="txt5 m-t-33 m-b-15">Einige Bühnen, auf denen ich spielen durfte</h3>
+			<!-- To check: logos taken from images/logos (all already in the folder). Remove any that should not be shown. -->
+			<div class="stage-logos d-flex justify-content-center align-items-center flex-w m-b-0">
+				<img src="../images/logos/palaissommer.png" width="180" height="80" loading="lazy" alt="Palais Sommer Dresden">
+				<img src="../images/logos/jazztagedresden.png" width="180" height="80" loading="lazy" alt="Jazztage Dresden">
+				<img src="../images/logos/rudolstadtfestival.png" width="180" height="80" loading="lazy" alt="Rudolstadt Festival">
+				<img src="../images/logos/tedxdresden.png" width="180" height="80" loading="lazy" alt="TEDxDresden">
+				<img src="../images/logos/moshairfestival.png" width="80" height="80" loading="lazy" alt="Moshair Festival">
+				<img src="../images/logos/soundofdresden.png" width="180" height="80" loading="lazy" alt="Sound of Dresden">
+				<img src="../images/logos/jazzclubtonne.png" width="180" height="80" loading="lazy" alt="Jazzclub Tonne Dresden">
+			</div>
+		</div>
+	</section>
+
+	<!-- Booking -->
+	<section class="section-welcome bg9 sec" id="booking">
+		<div class="container t-center">
+			<span class="tit2 t-center">
+				Lass mich dir meine Musik zeigen
+			</span>
+			<h2 class="tit3 t-center m-t-5 sec-head">
+				Live-Konzert buchen
+			</h2>
+			<div>
+				<p class="m-b-20" style="max-width: 800px; margin-left: auto; margin-right: auto;">
+					Jedes Event hat seine eigene Stimmung, und ich mag es, wenn die Musik dazu passt.
+					Ob Konzert, Feier oder ein Abend zu Hause: Ich spiele solo oder mit Freunden, ganz wie es für dich am besten passt.
+					<br>Schreib mir dein Datum, deinen Ort und die Atmosphäre, die du dir vorstellst. Ich antworte dir persönlich.
+				</p>
+				<div class="d-flex justify-content-center flex-w sec-btns">
+					<a href="mailto:faridbenmiles@gmail.com?subject=Konzertanfrage&amp;body=Hallo%20Farid%2C%0A%0ADatum%3A%20%0AOrt%3A%20%0AArt%20des%20Events%3A%20%0A%0ADanke!" class="btn1 flex-c-m size6 txt3 m-10">
+						Angebot anfragen <i class="m-l-10 fa fa-envelope"></i>
+					</a>
+				</div>
+				<p class="sec-cta">
+					oder schreib mir auf
+					<a href="https://wa.me/4915225173733?text=Hallo%20Farid%2C%20ich%20m%C3%B6chte%20ein%20Konzert%20buchen." target="_blank" rel="noopener" class="inline-link">WhatsApp</a>
+					oder <a href="" data-toggle="modal" data-target="#modal-calendar" class="inline-link">buch einen Anruf</a>.
+				</p>
+				<a href="live-musik-projekte-dresden.html" class="txtlink sec-cta">
+					Alle meine Musikprojekte entdecken
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Quote band before the sign-up. Easy to change (text below) or remove (delete this whole <section>). -->
+	<section class="section-intro">
+		<div class="header-intro parallax100 t-center p-t-225 p-b-250 quote-whangarei">
+			<em class="tit7 p-l-15 p-r-15">
+				"Wir waren begeistert und freuen uns auf das nächste Konzert."
+			</em>
+			<p class="quote-author p-t-15 p-l-15 p-r-15">Ingo Zimmer, Nacht der Kunst Leipzig (2025)</p>
+		</div>
+	</section>
+
+	<!-- Upcoming concerts: hides past dates and shows "New dates coming soon" when the list is empty -->
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			var today = new Date().toISOString().slice(0, 10);
+			var items = document.querySelectorAll("#concert-list li");
+			var shown = 0;
+			items.forEach(function (li) {
+				if ((li.getAttribute("data-date") || "") < today) { li.style.display = "none"; } else { shown++; }
+			});
+			if (shown === 0) {
+				document.getElementById("concert-list").style.display = "none";
+				document.getElementById("no-concerts").style.display = "block";
+			}
+		});
+	</script>
+
+	<!-- Sign up -->
+	<section class="bg9 sec">
+		<div>
+			<form action="https://faridbenmiles.us12.list-manage.com/subscribe/post?u=b48a727301057021e14543d69&amp;id=6fdffcc9f1&amp;f_id=003566e9f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate flex-c-m flex-w flex-col-c-m-lg p-l-5 p-r-5 signup-form" target="_self" novalidate="">
+				<span class="txt5 m-10">
+					Bleib in Kontakt
+				</span>
+				<div class="wrap-input-signup size17 bo2 bo-rad-5 bgwhite pos-relative txt10 m-10">
+					<input type="email" name="EMAIL" class="required email bo-rad-5 sizefull txt10 p-l-20" id="mce-EMAIL" required="" value="" placeholder="E-Mail-Adresse" autocomplete="email">
+					<i class="fa fa-envelope ab-r-m m-r-18" aria-hidden="true"></i>
+				</div>
+				<button type="submit" name="subscribe" id="mc-embedded-subscribe" class="btn3 flex-c-m size18 txt3 trans-0-4 m-10" value="Subscribe">
+					Anmelden
+				</button>
+			</form>
+			<p class="signup-note">
+				Newsletter-Versand über Mailchimp · <a href="../privacy-policy.html" class="inline-link">Datenschutzerklärung</a>
+			</p>
+		</div>
+	</section>
+
+	</main>
+
+	<!-- Footer -->
+	<footer class="bg4 gradient2">
+		<div class="bg2">
+			<div class="container p-t-20 p-b-20">
+				<div class="row p-l-15 p-r-15">
+					<div class="col-sm-4 col-md-4 p-t-20 d-flex flex-column align-items-center">
+						<!-- - -->
+						<p class="txt13" id="contact-footer" style="line-height: 1.1;">
+							Kontakt
+						</p>
+
+						<ul class="m-b-20 m-t-33">
+							<li class="txt14 m-b-14">
+								<i class="fa fa-map-marker-alt fs-16 dis-inline-block size19" aria-hidden="true"></i>
+								Bautzner Str. 58, 01099 Dresden, Deutschland
+							</li>
+
+							<li class="txt14 m-b-14">
+								<i class="fa fa-phone-alt fs-16 dis-inline-block size19" aria-hidden="true"></i>
+								(+49) 152 2517 3733
+							</li>
+
+							<li class="txt14 m-b-14">
+								<i class="fa fa-envelope fs-13 dis-inline-block size19" aria-hidden="true"></i>
+								faridbenmiles@gmail.com
+							</li>
+							<li class="txt14 m-b-14">
+								<i class="fa fa-calendar-alt fs-13 dis-inline-block size19" aria-hidden="true"></i>
+								<a href="" class="txt14 c-white" data-toggle="modal" data-target="#modal-calendar">Termin buchen</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="quick-links col-sm-4 col-md-4 p-t-20 m-b-20 d-flex flex-column align-items-center">
+						<!-- - -->
+						<p class="txt13" style="line-height: 1.1;">
+							Seiten
+						</p>
+
+						<div class="m-b-5 m-t-33">
+							<a href="index.html" class="txt15 c-white">
+								Startseite
+							</a>
+						</div>
+						<div class="m-b-5">
+							<a href="gitarren-ukulele-unterricht-dresden.html" class="txt15 c-white">
+								Unterricht in Dresden
+							</a>
+						</div>
+						<div class="m-b-5">
+							<a href="live-musik-projekte-dresden.html" class="txt15 c-white">
+								Live-Musik-Projekte
+							</a>
+						</div>
+						<div class="m-b-5">
+							<a href="akustik-gitarrist-komponist.html" class="txt15 c-white">
+								Farid Ben Miles
+							</a>
+						</div>
+						<div class="m-b-5">
+							<a href="ueber-mich.html" class="txt15 c-white">
+								Über mich
+							</a>
+						</div>
+					</div>
+
+					<div class="social-links col-sm-4 col-md-4 p-t-20 d-flex flex-column align-items-center">
+						<!-- Social Links -->
+						<p class="txt13" style="line-height: 1.1;">
+							Social
+						</p>
+
+						<ul class="m-b-20 m-t-33">
+							<li class="txt14 m-b-14">
+								<a href="https://youtube.com/faridbenmiles" target="_blank" class="fs-15 txt17 c-white">
+									<i class="fa fa-youtube fs-16 dis-inline-block size19" aria-hidden="true"></i>
+									YouTube
+								</a>
+							</li>
+
+							<li class="txt14 m-b-14">
+								<a href="https://facebook.com/faridbenmiles" target="_blank" class="fs-15 txt17 c-white">
+									<i class="fa fa-facebook fs-16 dis-inline-block size19" aria-hidden="true"></i>
+									Facebook
+								</a>
+							</li>
+
+							<li class="txt14 m-b-14">
+								<a href="https://instagram.com/faridbenmiles" target="_blank" class="fs-15 txt17 c-white">
+									<i class="fa fa-instagram fs-13 dis-inline-block size19" aria-hidden="true"></i>
+									Instagram
+								</a>
+							</li>
+							<li class="txt14 m-b-14">
+								<a href="https://tiktok.com/faridbenmiles" target="_blank" class="fs-15 txt17 c-white">
+									<i class="fa fa-tiktok fs-13 dis-inline-block size19" aria-hidden="true"></i>
+									TikTok
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="container">
+					<div class="d-flex justify-content-center p-2 border-top">
+						<p class="m-0 small">
+							<div class="txt17 p-r-20 p-t-5 p-b-5">
+								&copy; 2027 Farid Ben Miles. Alle Rechte vorbehalten.
+							</div>
+							
+							<div class="txt17 p-r-20 p-t-5 p-b-5">
+								<a href="../impressum.html" class="fs-15 txt17 c-white">Impressum</a>
+							</div>
+							
+							<div class="txt17 p-r-20 p-t-5 p-b-5">
+								<a href="../privacy-policy.html" class="fs-15 txt17 c-white">Datenschutz</a>
+							</div>
+							<div class="txt17 p-r-0 p-t-5 p-b-5">
+								<button id="manage-cookies" class="fs-15 txt17 c-white">Cookie-Einstellungen</button>
+							</div>
+							
+						</p>
+					</div>
+				</div>
+		</div>
+		
+		<!-- Cookies Consent -->
+		<div id="cookie-banner">
+			<div class="d-flex flex-column align-items-center justify-content-center" style="width: 100%;">
+				<!-- Text -->
+				<p>Ich verwende Cookies auf dieser Website, damit sie für dich besser funktioniert. Ist das okay für dich?
+					<a href="../privacy-policy.html">Zur Datenschutzerklärung</a>
+				</p>
+
+				<!-- Form (checkboxes in one line) -->
+				<form id="cookie-consent-form" class="d-flex gap-3">
+					<label>
+						<input type="checkbox" name="necessary" checked disabled> Notwendige Cookies
+					</label>
+					<label>
+						<input type="checkbox" name="analytics"> Statistik-Cookies
+					</label>
+					<label>
+						<input type="checkbox" name="calendar"> Google-Kalender-Cookies
+					</label>
+					<label>
+						<input type="checkbox" name="youtube"> Videos &amp; Musikplayer (YouTube, SoundCloud, Bandcamp)
+					</label>
+				</form>
+
+				<!-- Buttons (all in one line) -->
+				<div class="cookie-buttons d-flex gap-2">
+					<button id="reject-cookies">Alle ablehnen</button>
+					<button id="prefer-cookies">Auswahl speichern</button>
+					<button id="accept-cookies">Alle akzeptieren</button>
+				</div>
+			</div>
+		</div>
+
+	</footer>
+
+	<!-- Back to top -->
+
+	<!-- Container Selection1 -->
+	<div id="dropDownSelect1"></div>
+	
+	
+	<!-- Video Modal: Going Overseas (same playlist as index.html) -->
+	<div class="modal fade" id="modal-video-01" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?si=gjAYf9yE-2g0AMwP&amp;list=PL6i964kxZ6uNYnvabEwdPgFGxqFFq-j0c" tabindex="-1" role="dialog">
+		<div class="modal-dialog modal-lg">
+			<div class="close-mo-video-01" data-dismiss="modal">&times;</div>
+			<div class="wrap-video-mo-01">
+				<div class="modal-body">
+					<!-- Consent Banner -->
+					<div class="video-consent-banner">
+						<p>Dieses Video liegt auf YouTube. Bist du einverstanden?</p>
+						<button onclick="acceptMediaCookies('modal-video-01', 'https://www.youtube-nocookie.com/embed/videoseries?si=gjAYf9yE-2g0AMwP&amp;list=PL6i964kxZ6uNYnvabEwdPgFGxqFFq-j0c')">Akzeptieren</button>
+					</div>
+					<!-- Video Container -->
+					<div class="video-container embed-responsive embed-responsive-16by9"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Video Modal: Videos section, video 1: Tradivan (Farid Ben Miles). Update by Claude (2026-12-03): YouTube id Rv3SRhQrX5c -->
+	<div class="modal fade" id="modal-video-02" data-video-url="https://www.youtube-nocookie.com/embed/Rv3SRhQrX5c" tabindex="-1" role="dialog">
+		<div class="modal-dialog modal-lg">
+			<div class="close-mo-video-01" data-dismiss="modal">&times;</div>
+			<div class="wrap-video-mo-01">
+				<div class="modal-body">
+					<!-- Consent Banner -->
+					<div class="video-consent-banner">
+						<p>Dieses Video liegt auf YouTube. Bist du einverstanden?</p>
+						<button onclick="acceptMediaCookies('modal-video-02', 'https://www.youtube-nocookie.com/embed/Rv3SRhQrX5c')">Akzeptieren</button>
+					</div>
+					<!-- Video Container -->
+					<div class="video-container embed-responsive embed-responsive-16by9"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Video Modal: Videos section, video 2: Traditions (Farid Ben Miles). Update by Claude (2026-12-03): YouTube id _30K8Bei_iI -->
+	<div class="modal fade" id="modal-video-03" data-video-url="https://www.youtube-nocookie.com/embed/_30K8Bei_iI" tabindex="-1" role="dialog">
+		<div class="modal-dialog modal-lg">
+			<div class="close-mo-video-01" data-dismiss="modal">&times;</div>
+			<div class="wrap-video-mo-01">
+				<div class="modal-body">
+					<!-- Consent Banner -->
+					<div class="video-consent-banner">
+						<p>Dieses Video liegt auf YouTube. Bist du einverstanden?</p>
+						<button onclick="acceptMediaCookies('modal-video-03', 'https://www.youtube-nocookie.com/embed/_30K8Bei_iI')">Akzeptieren</button>
+					</div>
+					<!-- Video Container -->
+					<div class="video-container embed-responsive embed-responsive-16by9"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Video Modal: Videos section, video 3: To Build a Home (The Cinematic Orchestra). Update by Claude (2026-12-03): YouTube id Npq5tuo5938 -->
+	<div class="modal fade" id="modal-video-04" data-video-url="https://www.youtube-nocookie.com/embed/Npq5tuo5938" tabindex="-1" role="dialog">
+		<div class="modal-dialog modal-lg">
+			<div class="close-mo-video-01" data-dismiss="modal">&times;</div>
+			<div class="wrap-video-mo-01">
+				<div class="modal-body">
+					<!-- Consent Banner -->
+					<div class="video-consent-banner">
+						<p>Dieses Video liegt auf YouTube. Bist du einverstanden?</p>
+						<button onclick="acceptMediaCookies('modal-video-04', 'https://www.youtube-nocookie.com/embed/Npq5tuo5938')">Akzeptieren</button>
+					</div>
+					<!-- Video Container -->
+					<div class="video-container embed-responsive embed-responsive-16by9"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Video Modal: Tree Song, live at the Palais Sommer. Update by Claude (2026-12-04): YouTube id aE78k1sTOSk (before: VIDEO_ID placeholder) -->
+	<div class="modal fade" id="modal-video-05" data-video-url="https://www.youtube-nocookie.com/embed/aE78k1sTOSk" tabindex="-1" role="dialog">
+		<div class="modal-dialog modal-lg">
+			<div class="close-mo-video-01" data-dismiss="modal">&times;</div>
+			<div class="wrap-video-mo-01">
+				<div class="modal-body">
+					<!-- Consent Banner -->
+					<div class="video-consent-banner">
+						<p>Dieses Video liegt auf YouTube. Bist du einverstanden?</p>
+						<button onclick="acceptMediaCookies('modal-video-05', 'https://www.youtube-nocookie.com/embed/aE78k1sTOSk')">Akzeptieren</button>
+					</div>
+					<!-- Video Container -->
+					<div class="video-container embed-responsive embed-responsive-16by9"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- 📅 Google Calendar Modal -->
+	<div id="modal-calendar" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+		<div class="modal-dialog modal-lg" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Schließen">&times;</button>
+				</div>
+				<div class="modal-body">
+					<!-- Consent Banner (Hidden by Default) -->
+					<div id="calendar-consent-banner" class="calendar-consent-banner">
+						<p>Für Terminbuchungen nutze ich Google Kalender, der Cookies setzt. </br>Bitte akzeptiere, um den Google Kalender zu öffnen.</p>
+						<button id="accept-calendar-consent">Akzeptieren</button>
+					</div>
+					<!-- Google Calendar Iframe -->
+					<iframe id="calendarIframe" width="100%" height="600" frameborder="0" style="display: none;"></iframe>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	
+	
+
+<!-- jQuery doit venir tôt et sans defer -->
+<script src="../vendor/jquery/jquery-3.2.1.min.js"></script>
+
+<!-- Tes scripts perso -->
+<script defer src="../coverage/cookies.js"></script>
+<script defer src="../js/g-calendar.js"></script>
+<script defer src="../js/youtube.js"></script>
+<script defer src="../js/toc-float.js"></script>
+<script defer src="../js/main.js"></script>
+
+<!-- Plugins -->
+<script defer src="../vendor/parallax100/parallax100.js"></script>
+<script defer src="../vendor/bootstrap/js/popper.min.js"></script>
+<script defer src="../vendor/bootstrap/js/bootstrap.min.js"></script>
+<script defer>
+  document.addEventListener("DOMContentLoaded", function() {
+    $('.parallax100').parallax100();
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var box = document.getElementById("bandcamp-player");
+    if (!box) return;
+    function hasConsent() { return document.cookie.split(";").some(function (c) { return c.trim() === "mediaConsent=accepted"; }); }
+    function loadPlayer() {
+      if (box.querySelector("iframe")) return;
+      var iframe = document.createElement("iframe");
+      iframe.src = box.getAttribute("data-src");
+      iframe.title = "Going Overseas von Farid Ben Miles (Bandcamp-Player)";
+      iframe.setAttribute("seamless", "");
+      box.innerHTML = "";
+      box.appendChild(iframe);
+    }
+    function onPlay() {
+      if (hasConsent()) { loadPlayer(); }
+      else { document.getElementById("bandcamp-consent").classList.add("show"); }
+    }
+    var play = document.getElementById("bandcamp-play");
+    play.addEventListener("click", onPlay);
+    play.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onPlay(); } });
+    document.getElementById("bandcamp-accept").addEventListener("click", function () {
+      setCookie("mediaConsent", "accepted", 365); // same cookie as the YouTube videos (coverage/cookies.js)
+      loadPlayer();
+    });
+  });
+</script>
+
+<!-- Defer the loading of YouTube scripts 
+	<script defer src="https://www.youtube.com/iframe_api"></script>-->
+
+<script>
+	document.addEventListener("DOMContentLoaded", function () {
+		document.querySelectorAll(".sidebar-contact").forEach(function (link) {
+			link.addEventListener("click", function () {
+				var hide = document.querySelector(".btn-hide-sidebar");
+				if (hide) hide.click();
+			});
+		});
+	});
+</script>
+</body>
+</html>

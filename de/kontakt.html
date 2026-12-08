@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+	<meta charset="UTF-8">
+	<!-- Update by Claude (2026-12-08), Farid: NEW German version of contact.html (same layout, text translated with "du", German title/description/alt texts, lang="de", canonical + hreflang en/de/x-default, WhatsApp messages prefilled in German).
+	     Paths to css/js/images get "../" because this page is in the /de/ folder. Links go to the German pages. -->
+
+	<!-- Update by Claude (2026-12-08): logo, "Startseite" (menu desktop + mobile) and footer link now go to the new German homepage de/index.html (before: ../index.html, English). -->
+	<title>Kontakt | Gitarrenunterricht &amp; Live-Musik in Dresden – Farid Ben Miles</title>
+	<meta name="description" content="Kontakt zu Farid Ben Miles in Dresden: Gitarren- und Ukulele-Unterricht, Konzerte und Live-Musik für Events. Per WhatsApp, E-Mail, Telefon oder Kalender.">
+	<link rel="canonical" href="https://faridbenmiles.com/de/kontakt.html">
+	<!-- Update by Claude (2026-12-08): language versions of this page for Google (hreflang). x-default = English. -->
+	<link rel="alternate" hreflang="en" href="https://faridbenmiles.com/contact.html">
+	<link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/kontakt.html">
+	<link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/contact.html">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Farid Ben Miles">
+	<meta property="og:locale" content="de_DE">
+	<meta property="og:title" content="Kontakt | Gitarrenunterricht &amp; Live-Musik in Dresden – Farid Ben Miles">
+	<meta property="og:description" content="Kontakt zu Farid Ben Miles in Dresden: Gitarren- und Ukulele-Unterricht, Konzerte und Live-Musik für Events. Per WhatsApp, E-Mail, Telefon oder Kalender.">
+	<meta property="og:url" content="https://dasq.github.io/fbm27/de/kontakt.html">
+	<meta property="og:image" content="https://dasq.github.io/fbm27/images/share/share-farid-ben-miles.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Farid Ben Miles mit seiner Akustikgitarre auf einem felsigen Hügel">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" type="image/png" href="../images/icons/favicon.png"/>
+	<link rel="stylesheet" type="text/css" href="../coverage/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="../coverage/fontawesome.css">
+	<link rel="stylesheet" type="text/css" href="../coverage/util.css">
+	<link rel="stylesheet" type="text/css" href="../coverage/main.css">
+
+	<!-- Structured data for Google: same address, phone and email as the footer. -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "LocalBusiness",
+		"name": "Farid Ben Miles",
+		"url": "https://faridbenmiles.com/",
+		"image": "https://faridbenmiles.com/images/photos/faridbenmiles-portrait-square.jpg",
+		"telephone": "+4915225173733",
+		"email": "faridbenmiles@gmail.com",
+		"address": {
+			"@type": "PostalAddress",
+			"streetAddress": "Bautzner Str. 58",
+			"postalCode": "01099",
+			"addressLocality": "Dresden",
+			"addressCountry": "DE"
+		},
+		"hasMap": "https://maps.app.goo.gl/P8UaKmauwAapXrJc9",
+		"sameAs": [
+			"https://instagram.com/faridbenmiles",
+			"https://youtube.com/faridbenmiles",
+			"https://bandcamp.com/faridbenmiles",
+			"https://facebook.com/faridbenmiles"
+		]
+	}
+	</script>
+
+	<!-- Menu titles that only open a submenu (Lessons, Music) -->
+	<style>
+		.menu-parent { cursor: pointer; }
+	</style>
+	<!-- Update by Claude (2026-12-08): on phones the newsletter button is 100px wide; "ANMELDEN" is longer than "SIGN-UP", so no letter spacing there (otherwise the word is cut). -->
+	<style>
+		@media (max-width: 768px) { #mc-embedded-subscribe { letter-spacing: 0; } }
+	</style>
+	<!-- Update by Claude (2026-12-08), Farid: German button labels are longer ("Angebot anfragen", "Lass uns sprechen"): on computers the button (fixed 255px) now grows with its text and keeps 25px on each side. Phones unchanged. -->
+	<style>
+		@media (min-width: 769px) { .btn1.size6 { width: auto; min-width: 255px; padding-left: 25px; padding-right: 25px; } }
+	</style>
+	<!-- Styles used only on this page: lower banner, row of contact details -->
+	<style>
+		@media (min-width: 768px) { .page-banner.contact-banner { height: 420px; } }
+		.contact-list { list-style: none; margin: 0 auto; padding: 0; max-width: 900px; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+		.contact-list li { flex: 1 1 190px; max-width: 280px; }
+		.contact-list a { display: block; height: 100%; padding: 20px 10px; background-color: rgba(255,255,255,0.45); border-radius: 5px; color: #2A211E; text-align: center; transition: background-color 0.3s; }
+		.contact-list a:hover, .contact-list a:focus { background-color: #fff; color: #5C1417; text-decoration: none; }
+		.contact-list i { display: block; margin-bottom: 10px; font-size: 26px; color: #5C1417; }
+		.contact-list strong { display: block; font-family: KarlaBold, sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: 2px; }
+		.contact-list span { font-size: 14px; overflow-wrap: anywhere; }
+		@media (max-width: 575px) { .contact-list { gap: 10px; } .contact-list li { flex: 0 0 calc(50% - 5px); } .contact-list a { padding: 15px 4px; } .contact-list span { font-size: 12px; } }
+	</style>
+</head>
+<body>
+
+	<header>
+		<!-- Header desktop -->
+		<div class="wrap-menu-header gradient1 trans-0-4">
+			<div class="container h-full">
+				<div class="wrap_header trans-0-3">
+					<!-- Logo -->
+					<div class="logo">
+						<a href="index.html">
+							<img width="43" height="60" src="../images/icons/logo-head-white-180.png" alt="Logo von Farid Ben Miles" data-logofixed="../images/icons/logo-head-white-180.png">
+						</a>
+					</div>
+
+					<!-- Menu -->
+					<div class="wrap_menu p-l-45 p-l-0-xl">
+						<nav class="menu">
+							<ul class="main_menu">
+								<li>
+									<a href="index.html">Startseite</a>
+								</li>
+								<li>
+									<a role="button" tabindex="0" aria-haspopup="true" class="menu-parent">Unterricht <i class="fas fa-caret-down submenu-icon"></i></a>
+									<ul class="sub_menu">
+										<li>
+											<a href="musikunterricht.html">Musikunterricht</a>
+										</li>
+										<li>
+											<a href="gitarren-ukulele-unterricht-dresden.html">Gitarren- &amp; Ukulele-Unterricht in Dresden</a>
+										</li>
+									</ul>
+								</li>
+								<li>
+									<a role="button" tabindex="0" aria-haspopup="true" class="menu-parent">Musik <i class="fas fa-caret-down submenu-icon"></i></a>
+									<ul class="sub_menu">
+										<li>
+											<a href="akustik-gitarrist-komponist.html">Farid Ben Miles</a>
+										</li>
+										<li>
+											<a href="live-musik-projekte-dresden.html">Live-Musik-Projekte</a>
+										</li>
+									</ul>
+								</li>
+								<li>
+									<a href="ueber-mich.html">Über mich</a>
+								</li>
+								<li>
+									<a href="kontakt.html">Kontakt</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+
+					<!-- Social -->
+					<div class="social flex-w flex-l-m p-r-20">
+						<a href="https://instagram.com/faridbenmiles" target="_blank" aria-label="Zu meiner Instagram-Seite"><i class="fa fa-instagram m-r-13" aria-hidden="true"></i></a>
+						<a href="https://youtube.com/faridbenmiles" target="_blank" aria-label="Zu meinem YouTube-Kanal"><i class="fa fa-youtube m-r-13 m-l-13" aria-hidden="true"></i></a>
+						<a href="https://bandcamp.com/faridbenmiles" target="_blank" aria-label="Zu meiner Bandcamp-Seite"><i class="fa fa-bandcamp m-r-13 m-l-13" aria-hidden="true"></i></a>
+						<a href="https://facebook.com/faridbenmiles" target="_blank" aria-label="Zu meiner Facebook-Seite"><i class="fa fa-facebook m-r-13 m-l-13" aria-hidden="true"></i></a>
+
+						<!-- Language Switcher -->
+						<div class="language-switcher m-l-13">
+							<a href="#" class="language-dropdown">
+								<img width="20" height="12" src="../images/logos/flag-deu.svg" alt="Deutsch" class="flag-icon"> <i class="fas fa-caret-down submenu-icon arrow-down"></i>
+							</a>
+							  <ul class="language-options">
+								<!-- Update by Claude (2026-12-08): English = same page in English. -->
+								<li class><a href="../contact.html" hreflang="en" lang="en"><img width="20" height="10" src="../images/logos/flag-eng.svg" alt="English" class="flag-icon"> English</a></li> 
+								<li><a href="/fr/"><img width="20" height="13" src="../images/logos/flag-fra.svg" alt="Französisch" class="flag-icon"> Français</a></li> 
+							  </ul>
+							
+						</div>
+						
+						
+						<button class="btn-show-sidebar m-l-33 trans-0-4" aria-label="Menü öffnen"></button>
+					</div>
+					 
+					 
+				</div>
+			</div>
+		</div>
+	</header>
+	
+	
+
+	<!-- Sidebar -->
+	<aside class="sidebar trans-0-4 bg1">
+		<!-- Button Hide sidebar -->
+		<button class="btn-hide-sidebar" aria-label="Menü schließen"><i class="fas fa-times"></i></button>
+
+		<!-- - -->
+		<ul class="menu-sidebar p-t-95 p-b-70">
+			<li class="t-center m-b-13">
+				<a href="index.html" class="txt19">Startseite</a>
+			</li>
+			<li class="t-center m-b-13">
+				<a role="button" tabindex="0" class="txt19 menu-parent">Unterricht <i class="fas fa-caret-down submenu-icon"></i></a>
+				<ul class="sidebar_sub_menu">
+					<li>
+						<a href="musikunterricht.html">Musikunterricht</a>
+					</li>
+					<li>
+						<a href="gitarren-ukulele-unterricht-dresden.html">Gitarren- &amp; Ukulele-Unterricht in Dresden</a>
+					</li>
+				</ul>
+			</li>
+			<li class="t-center m-b-13">
+				<a role="button" tabindex="0" class="txt19 menu-parent">Musik <i class="fas fa-caret-down submenu-icon"></i></a>
+				<ul class="sidebar_sub_menu">
+					<li>
+						<a href="akustik-gitarrist-komponist.html">Farid Ben Miles</a>
+					</li>
+					<li>
+						<a href="live-musik-projekte-dresden.html">Live-Musik-Projekte</a>
+					</li>
+				</ul>
+			</li>
+			<li class="t-center m-b-13">
+				<a href="ueber-mich.html" class="txt19">Über mich</a>
+			</li>
+			<li class="t-center">
+				<a href="kontakt.html" class="txt19 sidebar-contact">
+					Kontakt
+				</a>
+			</li>
+		</ul>
+		<a href="kontakt.html" class="btn3 flex-c-m size13 txt19 trans-0-4 m-l-r-auto c-white" data-toggle="modal" data-target="#modal-calendar">
+			Termin buchen <i class="m-l-10 fas fa-calendar-alt"></i>
+		</a>
+	</aside>
+
+	<main>
+
+	<!-- Title Page -->
+	<section class="section-slide">
+		<div class="page-banner contact-banner">
+			<img
+			  class="home-banner-img"
+			  src="../images/background/faridbenmiles-live-in-the-attic-dresden-1280.webp"
+			  srcset="
+				../images/background/faridbenmiles-live-in-the-attic-dresden-480.webp 480w,
+				../images/background/faridbenmiles-live-in-the-attic-dresden-768.webp 768w,
+				../images/background/faridbenmiles-live-in-the-attic-dresden-1280.webp 1280w"
+			  sizes="100vw"
+			  alt="Farid Ben Miles spielt live Gitarre auf einem Dachboden in Dresden"
+			  fetchpriority="high"
+			>
+			<div class="wrap-content-slide1 sizefull flex-col-c-m p-l-15 p-r-15 p-t-150 p-b-100">
+				<h1 class="tit1 t-center m-b-0">
+					<b>Kontakt</b>
+				</h1>
+				<p class="subtit1">
+					Gitarrenunterricht, Konzerte oder eine Frage?<br>Schreib mir.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Floating Contact Me -->
+	<div id="toc-container">
+		<button id="toc-toggle">Kontakt <i class="fa fa-comment-dots"></i> <span class="hideit"></span></button>
+		<nav id="floating-toc" class="hidden">
+			<ul>
+				<li><a href="https://wa.me/4915225173733?text=Hallo%20Farid%2C%20ich%20w%C3%BCrde%20gern%20mit%20dir%20sprechen!" target="_blank" rel="noopener"><i class="fa fa-whatsapp"></i> WhatsApp</a></li>
+				<li><a href="mailto:faridbenmiles@gmail.com"><i class="fa fa-envelope"></i> E-Mail</a></li>
+				<li><a href="tel:+49 152 2517 3733"><i class="fa fa-phone-alt"></i> Telefon</a></li>
+				<li><a href="" data-toggle="modal" data-target="#modal-calendar"><i class="fa fa-calendar-alt"></i> Kalender</a></li>
+			</ul>
+		</nav>
+	</div>
+
+	<!-- Lessons / Concerts: one WhatsApp button each, with its own prefilled message -->
+	<section class="section-welcome bg1 sec" id="how-can-i-help">
+		<div class="container">
+			<div class="t-center sec-head">
+				<span class="tit2 t-center">
+					Was suchst du?
+				</span>
+				<h2 class="tit3 t-center m-t-5">
+					Unterricht oder Live-Musik
+				</h2>
+			</div>
+			<div class="row sec-cols">
+				<div class="col-md-6 p-b-30 t-center">
+					<h3 class="txt5 m-b-13">
+						Unterricht
+					</h3>
+					<p class="m-b-0">
+						Gitarren- und Ukulele-Unterricht für Kinder und Erwachsene, in Dresden oder online.
+					</p>
+					<div class="d-flex justify-content-center flex-w p-t-20 sec-btns">
+						<a href="https://wa.me/4915225173733?text=Hallo%20Farid%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Gitarren-%20oder%20Ukulele-Unterricht." target="_blank" rel="noopener" class="btn1 flex-c-m size6 txt3 m-10">
+							Unterricht anfragen <i class="m-l-10 fa fa-whatsapp" aria-hidden="true"></i>
+						</a>
+					</div>
+					<p class="sec-cta m-b-0">
+						<a href="musikunterricht.html" class="inline-link">Musikunterricht</a>
+						&nbsp;·&nbsp;
+						<a href="gitarren-ukulele-unterricht-dresden.html" class="inline-link">Unterricht in Dresden</a>
+					</p>
+				</div>
+				<div class="col-md-6 p-b-30 t-center">
+					<h3 class="txt5 m-b-13">
+						Konzerte &amp; Events
+					</h3>
+					<p class="m-b-0">
+						Sologitarre, Duo oder Band für Konzerte, Hochzeiten und Events.
+					</p>
+					<div class="d-flex justify-content-center flex-w p-t-20 sec-btns">
+						<a href="https://wa.me/4915225173733?text=Hallo%20Farid%2C%20ich%20m%C3%B6chte%20Live-Musik%20f%C3%BCr%20mein%20Event%20buchen." target="_blank" rel="noopener" class="btn1 flex-c-m size6 txt3 m-10">
+							Live-Musik buchen <i class="m-l-10 fa fa-whatsapp" aria-hidden="true"></i>
+						</a>
+					</div>
+					<p class="sec-cta m-b-0">
+						<a href="live-musik-projekte-dresden.html" class="inline-link">Entdecke meine Musikprojekte</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Direct contact: same four contacts as the floating "Contact Me" box -->
+	<section class="section-welcome bg9 sec" id="direct-contact">
+		<div class="container">
+			<div class="t-center sec-head">
+				<span class="tit2 t-center">
+					Schreib mir
+				</span>
+				<h2 class="tit3 t-center m-t-5">
+					Direkter Kontakt
+				</h2>
+			</div>
+			<ul class="contact-list">
+				<li>
+					<a href="https://wa.me/4915225173733?text=Hallo%20Farid%2C%20ich%20w%C3%BCrde%20gern%20mit%20dir%20sprechen!" target="_blank" rel="noopener">
+						<i class="fa fa-whatsapp" aria-hidden="true"></i>
+						<strong>WhatsApp</strong>
+						<span>Schick mir eine Nachricht</span>
+					</a>
+				</li>
+				<li>
+					<a href="mailto:faridbenmiles@gmail.com">
+						<i class="fa fa-envelope" aria-hidden="true"></i>
+						<strong>E-Mail</strong>
+						<span>faridbenmiles@gmail.com</span>
+					</a>
+				</li>
+				<li>
+					<a href="tel:+4915225173733">
+						<i class="fa fa-phone-alt" aria-hidden="true"></i>
+						<strong>Telefon</strong>
+						<span>(+49) 152 2517 3733</span>
+					</a>
+				</li>
+				<li>
+					<a href="" data-toggle="modal" data-target="#modal-calendar">
+						<i class="fa fa-calendar-alt" aria-hidden="true"></i>
+						<strong>Kalender</strong>
+						<span>Gespräch buchen</span>
+					</a>
+				</li>
+			</ul>
+		</div>
+	</section>
+
+	<!-- Address: plain link to Google Maps, no embedded map (nothing is loaded from Google before a click) -->
+	<section class="section-welcome bg1 sec" id="address">
+		<div class="container t-center">
+			<span class="tit2 t-center">
+				Hier findest du mich
+			</span>
+			<h2 class="tit3 t-center m-t-5 sec-head">
+				In der Dresdner Neustadt
+			</h2>
+			<p class="m-b-0">
+				<i class="fa fa-map-marker-alt m-r-13" aria-hidden="true"></i>Bautzner Str. 58, 01099 Dresden, Deutschland
+			</p>
+			<a href="https://maps.app.goo.gl/P8UaKmauwAapXrJc9" target="_blank" rel="noopener" class="txtlink sec-cta">
+				In Google Maps öffnen
+			</a>
+		</div>
+	</section>
+
+	<!-- Sign up -->
+	<section class="bg9 sec">
+		<div>
+			<form action="https://faridbenmiles.us12.list-manage.com/subscribe/post?u=b48a727301057021e14543d69&amp;id=6fdffcc9f1&amp;f_id=003566e9f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate flex-c-m flex-w flex-col-c-m-lg p-l-5 p-r-5 signup-form" target="_self" novalidate="">
+				<span class="txt5 m-10">
+					Bleib in Kontakt
+				</span>
+				<div class="wrap-input-signup size17 bo2 bo-rad-5 bgwhite pos-relative txt10 m-10">
+					<input type="email" name="EMAIL" class="required email bo-rad-5 sizefull txt10 p-l-20" id="mce-EMAIL" required="" value="" placeholder="E-Mail-Adresse" autocomplete="email">
+					<i class="fa fa-envelope ab-r-m m-r-18" aria-hidden="true"></i>
+				</div>
+				<button type="submit" name="subscribe" id="mc-embedded-subscribe" class="btn3 flex-c-m size18 txt3 trans-0-4 m-10" value="Subscribe">
+					Anmelden
+				</button>
+			</form>
+			<p class="signup-note">
+				Newsletter-Versand über Mailchimp · <a href="../privacy-policy.html" class="inline-link">Datenschutzerklärung</a>
+			</p>
+		</div>
+	</section>
+
+	</main>
+
+	<!-- Footer -->
+	<footer class="bg4 gradient2">
+		<div class="bg2">
+			<div class="container p-t-20 p-b-20">
+				<div class="row p-l-15 p-r-15">
+					<div class="col-sm-4 col-md-4 p-t-20 d-flex flex-column align-items-center">
+						<!-- - -->
+						<p class="txt13" id="contact-footer" style="line-height: 1.1;">
+							Kontakt
+						</p>
+
+						<ul class="m-b-20 m-t-33">
+							<li class="txt14 m-b-14">
+								<i class="fa fa-map-marker-alt fs-16 dis-inline-block size19" aria-hidden="true"></i>
+								Bautzner Str. 58, 01099 Dresden, Deutschland
+							</li>
+
+							<li class="txt14 m-b-14">
+								<i class="fa fa-phone-alt fs-16 dis-inline-block size19" aria-hidden="true"></i>
+								(+49) 152 2517 3733
+							</li>
+
+							<li class="txt14 m-b-14">
+								<i class="fa fa-envelope fs-13 dis-inline-block size19" aria-hidden="true"></i>
+								faridbenmiles@gmail.com
+							</li>
+							<li class="txt14 m-b-14">
+								<i class="fa fa-calendar-alt fs-13 dis-inline-block size19" aria-hidden="true"></i>
+								<a href="" class="txt14 c-white" data-toggle="modal" data-target="#modal-calendar">Termin buchen</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="quick-links col-sm-4 col-md-4 p-t-20 m-b-20 d-flex flex-column align-items-center">
+						<!-- - -->
+						<p class="txt13" style="line-height: 1.1;">
+							Seiten
+						</p>
+
+						<div class="m-b-5 m-t-33">
+							<a href="index.html" class="txt15 c-white">
+								Startseite
+							</a>
+						</div>
+						<div class="m-b-5">
+							<a href="gitarren-ukulele-unterricht-dresden.html" class="txt15 c-white">
+								Unterricht in Dresden
+							</a>
+						</div>
+						<div class="m-b-5">
+							<a href="live-musik-projekte-dresden.html" class="txt15 c-white">
+								Live-Musik-Projekte
+							</a>
+						</div>
+						<div class="m-b-5">
+							<a href="akustik-gitarrist-komponist.html" class="txt15 c-white">
+								Farid Ben Miles
+							</a>
+						</div>
+						<div class="m-b-5">
+							<a href="ueber-mich.html" class="txt15 c-white">
+								Über mich
+							</a>
+						</div>
+					</div>
+
+					<div class="social-links col-sm-4 col-md-4 p-t-20 d-flex flex-column align-items-center">
+						<!-- Social Links -->
+						<p class="txt13" style="line-height: 1.1;">
+							Social
+						</p>
+
+						<ul class="m-b-20 m-t-33">
+							<li class="txt14 m-b-14">
+								<a href="https://youtube.com/faridbenmiles" target="_blank" class="fs-15 txt17 c-white">
+									<i class="fa fa-youtube fs-16 dis-inline-block size19" aria-hidden="true"></i>
+									YouTube
+								</a>
+							</li>
+
+							<li class="txt14 m-b-14">
+								<a href="https://facebook.com/faridbenmiles" target="_blank" class="fs-15 txt17 c-white">
+									<i class="fa fa-facebook fs-16 dis-inline-block size19" aria-hidden="true"></i>
+									Facebook
+								</a>
+							</li>
+
+							<li class="txt14 m-b-14">
+								<a href="https://instagram.com/faridbenmiles" target="_blank" class="fs-15 txt17 c-white">
+									<i class="fa fa-instagram fs-13 dis-inline-block size19" aria-hidden="true"></i>
+									Instagram
+								</a>
+							</li>
+							<li class="txt14 m-b-14">
+								<a href="https://tiktok.com/faridbenmiles" target="_blank" class="fs-15 txt17 c-white">
+									<i class="fa fa-tiktok fs-13 dis-inline-block size19" aria-hidden="true"></i>
+									TikTok
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="container">
+					<div class="d-flex justify-content-center p-2 border-top">
+						<p class="m-0 small">
+							<div class="txt17 p-r-20 p-t-5 p-b-5">
+								&copy; 2027 Farid Ben Miles. Alle Rechte vorbehalten.
+							</div>
+							
+							<div class="txt17 p-r-20 p-t-5 p-b-5">
+								<a href="../impressum.html" class="fs-15 txt17 c-white">Impressum</a>
+							</div>
+							
+							<div class="txt17 p-r-20 p-t-5 p-b-5">
+								<a href="../privacy-policy.html" class="fs-15 txt17 c-white">Datenschutz</a>
+							</div>
+							<div class="txt17 p-r-0 p-t-5 p-b-5">
+								<button id="manage-cookies" class="fs-15 txt17 c-white">Cookie-Einstellungen</button>
+							</div>
+							
+						</p>
+					</div>
+				</div>
+		</div>
+		
+		<!-- Cookies Consent -->
+		<div id="cookie-banner">
+			<div class="d-flex flex-column align-items-center justify-content-center" style="width: 100%;">
+				<!-- Text -->
+				<p>Ich verwende Cookies auf dieser Website, damit sie für dich besser funktioniert. Ist das okay für dich?
+					<a href="../privacy-policy.html">Zur Datenschutzerklärung</a>
+				</p>
+
+				<!-- Form (checkboxes in one line) -->
+				<form id="cookie-consent-form" class="d-flex gap-3">
+					<label>
+						<input type="checkbox" name="necessary" checked disabled> Notwendige Cookies
+					</label>
+					<label>
+						<input type="checkbox" name="analytics"> Statistik-Cookies
+					</label>
+					<label>
+						<input type="checkbox" name="calendar"> Google-Kalender-Cookies
+					</label>
+					<label>
+						<input type="checkbox" name="youtube"> Videos &amp; Musikplayer (YouTube, SoundCloud, Bandcamp)
+					</label>
+				</form>
+
+				<!-- Buttons (all in one line) -->
+				<div class="cookie-buttons d-flex gap-2">
+					<button id="reject-cookies">Alle ablehnen</button>
+					<button id="prefer-cookies">Auswahl speichern</button>
+					<button id="accept-cookies">Alle akzeptieren</button>
+				</div>
+			</div>
+		</div>
+
+	</footer>
+
+	<!-- Back to top -->
+
+	<!-- Container Selection1 -->
+	<div id="dropDownSelect1"></div>
+	
+	
+	<!-- 📅 Google Calendar Modal -->
+	<div id="modal-calendar" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+		<div class="modal-dialog modal-lg" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Schließen">&times;</button>
+				</div>
+				<div class="modal-body">
+					<!-- Consent Banner (Hidden by Default) -->
+					<div id="calendar-consent-banner" class="calendar-consent-banner">
+						<p>Für Terminbuchungen nutze ich Google Kalender, der Cookies setzt. </br>Bitte akzeptiere, um den Google Kalender zu öffnen.</p>
+						<button id="accept-calendar-consent">Akzeptieren</button>
+					</div>
+					<!-- Google Calendar Iframe -->
+					<iframe id="calendarIframe" width="100%" height="600" frameborder="0" style="display: none;"></iframe>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	
+	
+
+<!-- jQuery doit venir tôt et sans defer -->
+<script src="../vendor/jquery/jquery-3.2.1.min.js"></script>
+
+<!-- Tes scripts perso -->
+<script defer src="../coverage/cookies.js"></script>
+<script defer src="../js/g-calendar.js"></script>
+<script defer src="../js/youtube.js"></script>
+<script defer src="../js/toc-float.js"></script>
+<script defer src="../js/main.js"></script>
+
+<!-- Plugins -->
+<script defer src="../vendor/parallax100/parallax100.js"></script>
+<script defer src="../vendor/bootstrap/js/popper.min.js"></script>
+<script defer src="../vendor/bootstrap/js/bootstrap.min.js"></script>
+<script defer>
+  document.addEventListener("DOMContentLoaded", function() {
+    $('.parallax100').parallax100();
+  });
+</script>
+
+<!-- Defer the loading of YouTube scripts 
+	<script defer src="https://www.youtube.com/iframe_api"></script>-->
+
+<script>
+	document.addEventListener("DOMContentLoaded", function () {
+		document.querySelectorAll(".sidebar-contact").forEach(function (link) {
+			link.addEventListener("click", function () {
+				var hide = document.querySelector(".btn-hide-sidebar");
+				if (hide) hide.click();
+			});
+		});
+	});
+</script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Proposal by Claude (2026-12-08): sitemap for Google, English + German pages with their language versions (hreflang). Impressum and privacy policy left out (no search value). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://faridbenmiles.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/music-lessons.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/music-lessons.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/musikunterricht.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/music-lessons.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/de/musikunterricht.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/music-lessons.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/musikunterricht.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/music-lessons.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/guitar-ukulele-lessons-in-dresden.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/guitar-ukulele-lessons-in-dresden.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/gitarren-ukulele-unterricht-dresden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/guitar-ukulele-lessons-in-dresden.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/de/gitarren-ukulele-unterricht-dresden.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/guitar-ukulele-lessons-in-dresden.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/gitarren-ukulele-unterricht-dresden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/guitar-ukulele-lessons-in-dresden.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/live-music-projects-dresden.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/live-music-projects-dresden.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/live-musik-projekte-dresden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/live-music-projects-dresden.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/de/live-musik-projekte-dresden.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/live-music-projects-dresden.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/live-musik-projekte-dresden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/live-music-projects-dresden.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/acoustic-guitarist-composer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/acoustic-guitarist-composer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/akustik-gitarrist-komponist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/acoustic-guitarist-composer.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/de/akustik-gitarrist-komponist.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/acoustic-guitarist-composer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/akustik-gitarrist-komponist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/acoustic-guitarist-composer.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/ueber-mich.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/de/ueber-mich.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/ueber-mich.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://faridbenmiles.com/de/kontakt.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faridbenmiles.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faridbenmiles.com/de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faridbenmiles.com/contact.html"/>
+  </url>
+</urlset>
